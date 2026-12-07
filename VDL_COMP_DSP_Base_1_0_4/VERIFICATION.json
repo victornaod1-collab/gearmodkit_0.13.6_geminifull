@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "Native/synthetic implementation checks; INTERNAL BETA, not company-wide release acceptance.",
+  "checks": [
+    "Core RT/reset/finite/silence/PDC at five rates and allocator negative controls",
+    "Model/runtime law, ballistics, link, SC, partition and bypass-state tests",
+    "Diagnostic tooling regression after removing SAT-only branches",
+    "Shared Engine vs previous runtime bit-identical in 400 stereo blocks, five rates, internal/external SC, gain/mix/bypass automation",
+    "Duplicate parameter IDs / mismatched model mapping rejected at compile time",
+    "Generated project standalone native checks",
+    "Existing C3 text REPORT comparison executed: acceptance NOT RUN"
+  ],
+  "unchanged_source": [
+    "CompRuntime.h",
+    "CompModel.h",
+    "Transport.h"
+  ],
+  "actual_VST3_parity": "NOT RUN: callback test now includes shared-Engine parity but local JUCE/CMake not available",
+  "not_run": [
+    "Windows BAT/MSVC/CMake/JUCE VST3 build",
+    "Instrumented callback/parity executable",
+    "Host mono/stereo/external SC, state recall, pluginval and DAW",
+    "Hardware fidelity and approved alias acceptance"
+  ],
+  "known_limits": [
+    "Offline prediction supports internal SC only",
+    "Probe does not emulate host parameter step snapping; use representable settings",
+    "2x oversampling and model control smoothing require target-specific verification"
+  ],
+  "removed": [
+    "DocDerr reference projects",
+    "SAT-specific adapter/reader contract/CLI branches",
+    "Historical test logs, audit/example reports and duplicate evidence payloads"
+  ],
+  "documentation_check": "PASS: generator copies start_here.md; AGENTS.md removed; README references updated. No DSP/source change, native checks not rerun for docs-only edits.",
+  "update_1_0_3": "READER_CONTRACT for Stimulus 1.0.3 + diagnostics dry path from manifest; run.py check PASS (Linux), predict_c3 on synthetic C3L/C3S PASS. Windows NOT RUN."
+}

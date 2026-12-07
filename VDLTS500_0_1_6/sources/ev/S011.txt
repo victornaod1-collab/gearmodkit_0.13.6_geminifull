@@ -1,0 +1,5 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://patents.google.com/patent/US5802182
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-11-07 09:49 UTC)
+
+US5802182A 'Audio process distortion', inventor Eric K. Pritchard, filed 1996-12-02, granted 1998-09-01, expired (maintenance fees 2006). General technique: filters plus distortion emulating tubes and magnetic cores; FIG. 8 tape recorder emulator (pre-emphasis, tube-style stage, B-H stage, de-emphasis). Never mentions Sound Skulptor TS500 or a commercial product => not TS500-specific; no TS500 patent found. Google Patents search page itself not usable (robots).

@@ -1,0 +1,31 @@
+L34 (07/12) audit-4b TS500 mode=1: null -9.7 dB at every level. Cause found and measured.
+
+1. What the -9.7 dB is (WAV fit at 1 kHz, -20 dBu, steady state from sample 9600; oracle_4a vs product_4b of tests/audit4b_TS500_mode1.txt run):
+   amplitude ratio B/A -39.95 dB, phase B-A -18.19 deg. LS-aligned gain gives -39.95 + 20 log10 cos(18.19 deg) = -40.40 dB (the "gain" ear prints);
+   null = 20 log10 |sin 18.19 deg| = -10.1 dB (printed -9.7 with residual harmonics). Not a scale error: a pure phase error, constant in level.
+   => the earlier STATE guess "V/FS out ~104.7 would explain the gain" is withdrawn: the amplitude ratio at 1 kHz is -39.95 dB (scale 99.4), and gain is a separate row from null.
+
+2. Where the phase comes from (small-signal, gmk ac of the golden netlist vs the product; tests/l34_linear_split.py -> tests/L34_LINEAR_SPLIT.txt):
+   Oracle TP3/TP2 (U2b playback / TP2) = -1.43 dB, +22.5 deg at 1 kHz (HD1 = HEAD_COIL fixed R 1.1 ohm + L 7.4 mH from sync_map).
+   JPK hardware (tests/BENCH_JPK.txt): TP3/TP2 -6.94 dB at 1 kHz, -6.85/-6.63 dB at 100 Hz (flat, tilt +0.29 dB); the product follows it (bench PASS), the fixed-L Oracle does not.
+   A series R-L head cannot give a flat ratio: 7.4 mH fits 100 Hz (-6.81 dB) but is +5.5 dB off at 1 kHz; 3.6 mH fits 1 kHz (-7.22 dB) but is -5.5 dB off at 100 Hz.
+   Product: TP3 = headGain*TP2 (linear part flat, 0 deg) by design: U2b is the inverse of the head divider, rho(s) = c Zf_inf Y(s).
+
+3. The head impedance that makes U2b an exact inverse (c = 0.5099 = kHeadC, Rs = 620/5 = 124 ohm, U2b: R20 || 4 x (Rk + Ck)):
+   Zc(s) = Rs rho/(1-rho) is exactly (fit cost 6e-30) a Foster network  R0 + sum_k sL_kR_k/(R_k+sL_k):
+   R0 1.043 ohm; (R, L) = (13.355 ohm, 1.8038 mH) (23.684, 0.93454 mH) (83.026, 1.0462 mH) (7.9019, 3.5797 mH). All elements positive.
+   Cross-check against independent numbers: Leff = 7.08 mH @100 Hz, 3.36 mH @1 kHz (forum fit in DECISIONS: 7.4 / 3.6 mH). |Zc| 4.78 ohm @100 Hz, 26.2 ohm @1 kHz, 89.9 ohm @10 kHz.
+   tests/diag/TS500_hdfoster.net = golden r2 with only HD1 replaced by this network (diagnostic, not locked).
+
+4. Result (FAIL on old HD1 / PASS on new HD1):
+   gmk ac OUT, DG412 masks matched to product (see 5): TP3/TP2 golden -6.81 / -1.43 / -0.30 dB at 100 / 1k / 10k; foster -6.85 / -6.88 / -6.98 dB (JPK -6.94).
+   OUT phase at 1 kHz: golden 25.5 deg, foster 2.7 deg, product 2.69 deg. tests/l34_linear_split.py: worst phase-only null 100 Hz-10 kHz golden -7.6 dB, foster -26.0 dB (100 Hz), RESULT PASS.
+   audit-4b (DK Oracle 8x, --dsp .) with the foster netlist: null -36.1 dB at -20/-10/0 dBu (was -9.7), gain B/A -34.31/-34.30/-34.31 dB (tests/audit4b_TS500_mode1_hdfoster.txt).
+   Residual: steady-state 1 kHz ratio -34.309 dB, phase +0.898 deg, null window-independent (-36.1 dB in every 6000-sample block) => 0.9 deg = -36.1 dB (20 log10 sin 0.898 deg). Still above the -60 dB gate.
+
+5. Second audit-configuration error (does not change the verdict by itself): audit-4b used the Oracle with DG412 U6/U7/U8 default 0000 (all switches open: head-bump network and low-pass disconnected)
+   while the product runs speed=1 (15") eq=1 (EQ~). Matching masks (sheet-3 logic: HBE high -> U6 ch1+ch4; 15" -> HB1 high, HB2 low -> U7/U8 ch1+ch2): --set ...,U6=1001,U7=1100,U8=1100.
+   Effect with the golden HD1: OUT phase 1 kHz 21.8 -> 25.5 deg (worse), so the mismatch is HD1, not the switch state.
+
+6. Open (STATE): L37 HW: replace HD1 HEAD_COIL in the golden netlist by the network of section 3 and lock (return line in DECISIONS). L38: residual 0.9 deg @1 kHz (null -36.1 dB) after that.
+   The gain row (-34.3 dB) is the output V/FS (user item): 10^(34.31/20) = 51.9 if it is all scale.

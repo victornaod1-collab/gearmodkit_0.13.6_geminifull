@@ -1,0 +1,2 @@
+# sources/manifest.tsv — Gear Mod Kit WP1 source ledger (do not package sources/ binaries into releases)
+# id	kind	target	date	sha256	page	note

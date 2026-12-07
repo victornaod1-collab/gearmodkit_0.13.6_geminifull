@@ -1,0 +1,16 @@
+{
+  "baseline": "VDL_SAT_DSP_Kit_2_3_0.zip",
+  "baseline_sha256": "750bbff69ffaae457fb522ea6c6f221f60224904a47a6f84cc2f50c42617c6b3",
+  "runtime_unchanged": {
+    "Transport.h": "00d29d2a810b7685d956cd6030be2b068c4dbfafeb1d1612928f54d102b262dc",
+    "PluginProcessor.h": "d3a9aaa539dd17b1e02d562cc41002836f571049f4e6eb51cf5432d7405c018a",
+    "DspCore.h": "2c6b1253ce69e70faca2909d3c6607b8294e33edf78985884aceb3b770795c2c",
+    "CubicAdaa.h": "1814a7902a1925662e3f0cc8ba886e985675ed306e2251eca41780e07607817b",
+    "RawBlocks.h": "3683e3e90a7d3f0f8856b15f816be6cdec2cf567ac88ef0ab64e15cc4d3bd3ea",
+    "Adaa.h": "c16f56667de0013b9e8199278fd8caf042f5658e24dd738a0d738665a73c6b81",
+    "PluginProcessor.cpp": "8303121212bbe7577f5b5aeededf5427af5feea3f5d2eaf2da241cb5e02f9c61"
+  },
+  "removed": "Capture/stimulus/analyzer, fitting, optimizer, model selection, automatic compensation generation, design/deliver workflows. Original ZIP untouched.",
+  "added": "Diagnostic coefficients, standalone project/Windows entry, stdlib-only checker, report-first agent instructions.",
+  "validation": "tests/RESULTS.json; core execution only unless otherwise recorded."
+}

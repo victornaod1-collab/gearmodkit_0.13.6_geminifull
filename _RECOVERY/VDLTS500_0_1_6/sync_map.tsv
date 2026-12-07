@@ -1,0 +1,19 @@
+V+	-	schematic +-15 V rails	số đo hãng	15
+V-	-	schematic +-15 V rails	số đo hãng	-15
+RHD0	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	1.043
+RHS1	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	13.355
+LHS1	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0018038
+RHS2	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	23.684
+LHS2	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.00093454
+RHS3	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	83.026
+LHS3	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0010462
+RHS4	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	7.9019
+LHS4	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0035797
+T1_LM	-	DECISIONS.md T1: Z3002E datasheet 61.2 H @100 Hz (part inferred from board photo/MU524 list)	UNVERIFIED	61.2
+T1_DCR_P	-	Z3002E 2k1 primary: RS page sources/ev/S009.txt (distributor spec; JPK 'DCR 2.2k'; part identity in TS500 inferred)	UNVERIFIED	2100
+T1_DCR_S	-	Z3002E 2k2 secondary: RS page sources/ev/S009.txt (distributor spec; JPK 'DCR 2.2k'; part identity in TS500 inferred)	UNVERIFIED	2200
+T2_DCR_P	-	JPK topic 304 (sources/ev/S001.txt): TP7-0V 5.2 ohm = P1||P2 -> 10.4 each (split is derived, total is measured)	UNVERIFIED	10.4
+T2_DCR_S	-	JPK topic 304 (sources/ev/S001.txt): out hot-cold 23 ohm = S1+S2 series -> 11.5 each (split is derived, total is measured)	UNVERIFIED	11.5
+kLoadAssumed	-	DECISIONS.md Gap 'Tải sau T2': RL 10 kOhm typical balanced input (header constant, not a netlist part)	UNVERIFIED	10000
+kZrI0	-	Z-diode reverse-current scale of the DSP clamp table (header constant 1e-7, not a netlist part)	UNVERIFIED	1e-7
+kT1SecDcr	-	Z3002E secondary DCR 2k2: sources/ev/S009.txt, same value as T1_DCR_S (header constant, not a netlist part)	UNVERIFIED	2200

@@ -1,0 +1,7 @@
+# CPU TS500 0.1.6 (07/12; sandbox Linux g++ -O2 -std=c++17; stereo 5s noise -12 dBFS, min of 3 runs)
+# Product Ts500Circuit.h is closed-form (0 Newton iterations). Oracle DK (gmk_dk_runtime.h) is offline only.
+CPU 0.1.6 stereo 48 kHz:  1296.9 ns/stereo_spl | 0.0623 s/s |  6.23% CPU | Newton: 0 (closed-form)
+CPU 0.1.6 stereo 96 kHz:  1296.0 ns/stereo_spl | 0.1244 s/s | 12.44% CPU | Newton: 0 (closed-form)
+CPU 0.1.6 stereo 192 kHz: 1295.0 ns/stereo_spl | 0.2486 s/s | 24.86% CPU | Newton: 0 (closed-form)
+# Reference single-run product_test (10 s @48k): 0.0715 s/s (sandbox) / 0.0486 s/s (older container)
+# Reference Oracle DK (tests/verify_cpp_TS500.txt): 36221.6 ns/spl (695.46% @192k), nl=51 state=69 newton=7.75/100

@@ -1,0 +1,7 @@
+# NAME	expr (biểu thức ref, hoặc - = không thuộc netlist)	nguồn	trạng thái (hãng / số đo / PROXY / PLACEHOLDER / UNVERIFIED)	value (chỉ fixture, số; gmk.py spice đọc)
+# Ví dụ (bỏ dấu # để dùng; dòng có # bị mọi tool bỏ qua):
+#R35	R35+RV1	ví dụ: hằng DSP = tổng hai ref (trimmer ở trị số danh định)	hãng
+#VP	-	ví dụ: rail đặt tên như node trong netlist; setup guide, test point	số đo hãng	24
+#T1_LM	-	ví dụ: Lm mỗi cuộn sơ cấp; datasheet không công bố, SOUL §0 cho dưới ngưỡng trong 20 Hz–20 kHz	PLACEHOLDER	5
+#T1_DCR_P	-	ví dụ: DCR mỗi cuộn sơ cấp, datasheet hãng	hãng	24
+#kRon	-	ví dụ: không phải linh kiện netlist (DG412 Ron fixture 25 ohm)	UNVERIFIED

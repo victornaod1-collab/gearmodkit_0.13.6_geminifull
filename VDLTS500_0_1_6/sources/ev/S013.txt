@@ -1,0 +1,120 @@
+# source: https://www.soundskulptor.com/forum/index.php?topic=304.0
+# class: designer-forum  fetched: 2026-12-07  plan: P9DAF
+# capture: tool=kit-fetch status=200 via=direct attempts=direct:200:2528B text_bytes=2528 img_content=0 body_sha=5419bd53d61ecc7dcc3582ff8ef11c6382efc063c7b9109c592e4dd260fca0b4
+# quote: Check there is no DC voltage on TP7.
+# ---
+No Output - solved!
+ Login
+ Register
+ Menu
+ Login
+ Register
+ Home
+ Help
+ Search
+ Login
+ Register
+ Sound Skulptor forums
+ » 
+ Build help and troubleshooting
+ » 
+ TS500 Tape Simulator
+ No Output - solved!
+« previous next »
+ Print
+Pages: [1] 
+ Author
+ Topic: No Output - solved!
+December 08, 2022, 08:25:11 PM
+ Read 8971 times
+ hasanova
+Newbie
+Posts: 11
+Karma: +0/-0
+ No Output - solved!
+Hi,
+I've built two TS500's. One is working with correct output voltages. The other has no output.
+- Correct power voltages (+16/-16 VDC).
+- Peak-meter is working and I can set it correctly.
+- I've swapped all IC's, on both units, but still no output.
+- I've Re-touched solder joints, still no output.
+- I've compared continuity on the transformers of both units, but both were still in circuit.
+Where should I look?
+ « Last Edit: December 22, 2022, 07:17:58 PM by hasanova »
+ Logged
+December 10, 2022, 11:31:55 AM
+ Reply #1
+ JPK
+Administrator
+Hero Member
+Posts: 1500
+Karma: +45/-0
+ Re: No Output
+Check there is no DC voltage on TP7.
+Check if you can follow the signal with your AC voltmeter on TP3, TP4, TP5, TP6 and TP7.
+ Logged
+JPK
+December 10, 2022, 08:54:49 PM
+ Reply #2
+ hasanova
+Newbie
+Posts: 11
+Karma: +0/-0
+ Re: No Output
+ConditionsOUTPUT = 26.6 mVACTP7 = 0.376 VDC
+input signal = sine 1kHz 0.4 VACOUTPUT = 0.00 VDCTP3 = 2.439 VAC
+(on input XLR between pins 2&3)TP4 = 2.439 VAC
+30” dpiTP5 = 2.433 VAC
+TAPE SAT on left (min)TP6 = 2.231 VAC
+BIAS/EQ on right (flat)TP7 = 4.178 VAC
+Both pots on 10
+TS500 ON
+ Logged
+December 11, 2022, 11:05:51 AM
+ Reply #3
+ JPK
+Administrator
+Hero Member
+Posts: 1500
+Karma: +45/-0
+ Re: No Output
+Check the output transformer coils resistors:
+- between TP7 and 0V : 5.2 ohms
+- between output hot and cold : 23 ohms
+ Logged
+JPK
+December 22, 2022, 07:17:25 PM
+ Reply #4
+ hasanova
+Newbie
+Posts: 11
+Karma: +0/-0
+ Re: No Output
+I had trouble logging in on the forum for a while, but in the end we sorted it out: it was a defect in the output transformer.
+I already swapped it for a new one, all is well in Audio-Land 
+Thank you JPK!
+ Logged
+ Print
+Pages: [1] 
+« previous next »
+ Sound Skulptor forums
+ » 
+ Build help and troubleshooting
+ » 
+ TS500 Tape Simulator
+ No Output - solved!
+SMF spam blocked by CleanTalk
+ SMF 2.0.17 |
+ SMF © 2019, Simple Machines | Powered by SMFPacks WYSIWYG Editor | Terms and Policies
+Sound Skulptor forums © 2026
+Theme by SMF Tricks
+ Login
+ ×
+ Welcome, Guest. Please login or register.
+ 1 Hour
+ 1 Day
+ 1 Week
+ 1 Month
+ Forever
+Login with username, password and session length
+ Login

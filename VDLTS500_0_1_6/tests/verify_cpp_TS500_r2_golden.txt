@@ -1,0 +1,5 @@
+ts500g_dk.h: 1 configs, pot groups ['P1', 'P2'] -> /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_vcpp_f9r5blvp
+check_sync  : PASS (PASS 0 constants checked, 0 shadow, 0 mismatch, 18 lines skipped (gmk:off))
+compile     : PASS (g++ -std=c++17 -O2 -Wall -Wextra -Werror)
+MAIN        : null -198.75 dB (PASS <= -120 dB) | dc 9.3e-11 V (PASS <= 1e-4) | CPU 37285.0 ns/spl (715.87% @ 192k,   0.1x RT) | nl=51 state=66 newton=7.05/54 | alias@15k  -73.3 dBc (re max(15k, 1k out))
+oracle ngspice: gain +15.909 vs +15.991 dB (diff 0.0820 dB) | max harm diff (> -90 dBc) 0.10 dB, max residual -114.1 dBc (FAIL: gain <= 0.05 dB; each harmonic <= 0.2 dB or residual <= -70 dBc)

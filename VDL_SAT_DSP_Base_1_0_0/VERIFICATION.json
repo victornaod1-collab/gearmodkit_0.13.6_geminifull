@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "Runtime source bytes identical to SAT Kit 2.3.0",
+      "pass_": true
+    },
+    {
+      "check": "New project CMake and Projucer identity + source entries",
+      "pass_": true
+    },
+    {
+      "check": "Existing project rejected without overwrite",
+      "pass_": true
+    },
+    {
+      "check": "Reject invalid project name/code ../escape/Abc1",
+      "pass_": true
+    },
+    {
+      "check": "Reject invalid project name/code Valid/abc1",
+      "pass_": true
+    },
+    {
+      "check": "Reject invalid project name/code Valid/A;11",
+      "pass_": true
+    },
+    {
+      "check": "Original vs extracted renderer bit-identical with same diagnostic tables",
+      "pass_": true,
+      "cases": 20
+    },
+    {
+      "check": "Generated project standalone core checks",
+      "pass_": true,
+      "output": "PASS RT source audit source/Transport.h\nPASS RT source audit source/Compensation.h\nPASS RT source audit source/PluginProcessor.h\nPASS RT source audit source/DspCore.h\nPASS RT source audit source/CubicAdaa.h\nPASS RT source audit source/RawBlocks.h\nPASS RT source audit source/Adaa.h\nPASS RT source audit source/PluginProcessor.cpp\nPASS RT source audit source/ModelData.h\nPASS RT guard rejects deliberate new\nPASS RT guard rejects deliberate reset\nPASS RT guard rejects deliberate malloc\nPASS RT automation/rates/block sizes: zero allocation AND deallocation\nPASS Bypass PDC exactly 76 samples",
+      "error": ""
+    },
+    {
+      "check": "All inherited core checks passed",
+      "pass_": true
+    },
+    {
+      "check": "Generator preserves unique identity when invoked from a generated project",
+      "pass_": true
+    }
+  ],
+  "not_run": [
+    "JUCE VST3 build and instrumented callback (CMake/local JUCE unavailable)",
+    "Windows batch execution / Visual Studio / Projucer",
+    "DAW / pluginval",
+    "Hardware fidelity and alias measurements"
+  ],
+  "scope": "Extraction/runtime checks on Linux g++; diagnostic fixture only. Original sound fitting not run or changed. New criteria are smoke assertions, not hardware acceptance gates."
+}

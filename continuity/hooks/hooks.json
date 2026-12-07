@@ -1,0 +1,8 @@
+{
+  "description": "continuity: state from STATE.md at start/after compaction; evidence on 'are you sure'; record state before stopping.",
+  "hooks": {
+    "SessionStart": [{"matcher": "startup|resume|clear|compact", "hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/state.py\" 2>/dev/null || python -I \"${CLAUDE_PLUGIN_ROOT}/scripts/state.py\"", "timeout": 10}]}],
+    "UserPromptSubmit": [{"hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/sure.py\" 2>/dev/null || python -I \"${CLAUDE_PLUGIN_ROOT}/scripts/sure.py\"", "timeout": 10}]}],
+    "Stop": [{"hooks": [{"type": "command", "command": "python3 -I \"${CLAUDE_PLUGIN_ROOT}/scripts/stop.py\" 2>/dev/null || python -I \"${CLAUDE_PLUGIN_ROOT}/scripts/stop.py\"", "timeout": 10}]}]
+  }
+}

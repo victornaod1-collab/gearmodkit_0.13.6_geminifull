@@ -1,0 +1,226 @@
+* Gear Mod Kit v0.12.1 — Curated standard audio SPICE library (extracted verbatim from sources/github/)
+* Status: tag VERIFIED = model đạt spec datasheet tại điểm ghi trong `verified_ngspice` (ngspice @ 27C), nguồn trong sources/manifest.tsv.
+* KHÔNG có nghĩa đường cong toàn dải đã khớp datasheet: chỉ `curve-check` PASS (CSV số hoá từ đồ thị) mới chứng minh điều đó. `range=` là dải model đã mô phỏng, không phải dải datasheet.
+
+* --- Diodes ---
+* verified_ngspice: VZ=2.400V@20mA (2.28-2.52), ZZT=21.0ohm (<=30), IR=90.4uA@1V (<=100uA) | onsemi 1N5221B p.2
+* gmk: UNVERIFIED src=ds_onsemi_1n5221b range="Z2V4 generic 2.4V 500mW zener = 1N5221B substitute; fit to datasheet limits, no curve"
+.MODEL Z2V4 D (IS=1e-14 N=1 RS=10 BV=2.2 IBV=20m NBV=8.6)
+* verified_ngspice: vF=0.930V@1A (typ 0.93, max 1.1) | onsemi 1N4001 p.2
+* gmk: UNVERIFIED src=ds_onsemi_1n4001 range="25C, IF=1A single point (typ); rail protection, not in signal path"
+.MODEL 1N4004 D (IS=5.2e-9 N=1.8 RS=0.042)
+* verified_ngspice: VF=0.821V@10mA (<1.0V) | Vishay 1N4148/1N914 p.1-2
+* gmk: UNVERIFIED src=ds_vishay_1n4148 range="25C,IF=0.1-20mA(same card as 1N4148, curve-check max=24.14%,median=5.22% > max 10%)"
+.MODEL 1N914 D (IS=2.1922e-08 N=2.4012 RS=1.155 CJO=4p M=.4 TT=20n)
+* verified_ngspice: VF=0.821V@10mA (<1.0V) | Vishay 1N4148 p.2
+* gmk: UNVERIFIED src=ds_vishay_1n4148 range="25C,IF=0.1-20mA(curve-check max=24.14%,median=5.22% > max 10%)"
+.MODEL 1N4148 D (IS=2.1922e-08 N=2.4012 RS=1.155 CJO=4p M=.4 TT=20n)
+* verified_ngspice: VF=0.177V@0.1A(<=0.32), 0.313V@1A(<=0.45), 0.477V@3A(<=0.75) | Onsemi 1N5817/D p.2 https://www.onsemi.com/download/data-sheet/pdf/1n5817-d.pdf
+* gmk: UNVERIFIED src=ds_onsemi_1n5817 range="27C,IF=0.02-10A(curve-check max=15.84%,median=10.95% > max 10%)"
+.MODEL 1N5817 D (IS=7.8252e-04 N=1.3570 RS=0.06228 CJO=190p M=.3 EG=.69 XTI=2)
+* verified_ngspice: VF=0.374V@10mA (<=0.40V) | Onsemi BAT54-D p.3
+* gmk: UNVERIFIED src=ds_onsemi_bat54 range="25C,IF=1uA-200mA(curve-check max=18.96%,median=5.49% > max 10%)"
+.MODEL BAT54 D (IS=1.1919e-08 N=1.0323 RS=0.9392 CJO=12p M=.3 EG=.69 XTI=2)
+* verified_ngspice: VF=0.349V@0.5A (<=0.385V) | Onsemi MBR0520L-D p.3
+* gmk: VERIFIED src=ds_onsemi_mbr0520l range="25C,IF=0.1mA-1A(curve-check<=3.07%,median=0.67%)"
+.MODEL MBR0520L D (IS=3.3940e-06 N=1.0173 RS=0.06402 CJO=180p M=.63 EG=.69 XTI=2)
+
+* --- BJTs ---
+* verified_ngspice: hFE=206@10mA,VCE=1V (spec 100..300) | Onsemi 2N3904/D p.2 https://www.onsemi.com/download/data-sheet/pdf/2n3904-d.pdf
+* gmk: VERIFIED src=ds_onsemi_2n3904 range="27C,IC=0.1-100mA,VCE=5V(curve-check<=6.79%,median=5.00%)"
+.MODEL 2N3904 NPN (IS=7.3305e-15 BF=209.6 VAF=100 IKF=5.1191e-01 NF=1.0109 RB=9.703 RE=0.002344 CJC=4E-12 CJE=8E-12 TR=250E-9 TF=350E-12)
+* verified_ngspice: hFE=195.8@9.8mA (spec 100..300@10mA) | Onsemi 2N3906 p.3 https://www.onsemi.com/download/data-sheet/pdf/2n3906-d.pdf
+* gmk: UNVERIFIED src=ds_onsemi_2n3906 range="27C,IC=1-100mA,VCE=-1V(curve-check Ic_med=8.56%,max=14.12%,hFE_med=6.83%)"
+.MODEL 2N3906 PNP (IS=6.2808e-15 BF=320.5 VAF=100 IKF=2.6446e-02 NF=1.0087 RB=1.802 RE=0.2793 ISE=8.2322e-14 NE=1.5271 CJC=4.5E-12 CJE=10E-12 TR=250E-9 TF=350E-12)
+* verified_ngspice: hFE=851.6@0.85mA,VCE=5V (400..1200@0.1mA, >=450@1mA) | Onsemi 2N5088-5089-D p.3
+* gmk: UNVERIFIED src=ds_onsemi_2n5089 range="27C,IC=0.1-40mA,VCE=5V(curve-check Ic<=6.45%,hFE<=5.64%)"
+.MODEL 2N5089 NPN (IS=6.5676e-12 BF=549.1 VAF=100 IKF=1.3579e-01 NF=1.2909 RB=0.0506 RE=0.005 CJC=4.017p CJE=4.973p TR=4.671n TF=822.3p)
+* verified_ngspice: hFE=275.5@1.1mA,VCE=-5V (>=250@1mA) | Onsemi 2N5087-D p.3
+* gmk: UNVERIFIED src=ds_onsemi_2n5087 fit_range=Vbe[-0.87,-0.56]V max_err=13.29% hFE_med=3.85%
+.MODEL 2N5087 PNP (IS=4.0158e-14 BF=288.1 VAF=100 IKF=2.5806e-02 NF=0.9981 RB=0.947 RE=0.7303 ISE=1.7127e-13 NE=1.4893)
+* verified_ngspice: hFE=123.7@1.0mA,197.5@100mA,VCE=10V (>=40@1mA, 100..300@150mA) | Onsemi 2N4401-D p.2,6
+* gmk: UNVERIFIED src=ds_onsemi_2n4401 range="27C,IC=0.15-100mA,VCE=10V(norm=150; curve-check Ic<=6.03%,hFE<=3.50%)"
+.MODEL 2N4401 NPN (IS=9.5893e-13 BF=219.4 VAF=100 IKF=1.9999e+01 NF=1.1629 RB=0.05 RE=0.005 ISE=3.7202e-12 NE=1.7346 CJC=11.01p CJE=24.07p TR=233.7n TF=466.5p)
+* verified_ngspice: hFE=222.8@10mA,VCE=-10V (>=100@10mA) | Onsemi 2N4403-D p.3,7
+* gmk: UNVERIFIED src=ds_onsemi_2n4403 range="27C,IC=0.15-100mA,VCE=-10V(norm=150; curve-check Ic<=4.64%,hFE<=4.14%, ngspice-42)"
+.MODEL 2N4403 PNP (IS=1.4278e-12 BF=311.5 VAF=100 IKF=1.0093e+00 NF=1.1672 RB=0.05002 RE=0.005002 ISE=1.4164e-12 NE=1.6377 CJC=14.76p CJE=19.82p TR=111.6n TF=603.7p)
+* verified_ngspice: hFE=27.5@1.65A, 19.0@2.85A,VCE=4V (20..70@4A) | Onsemi 2N3055-D p.2
+* gmk: UNVERIFIED src=ds_onsemi_2n3055 fit_range=Vbe[0.6,1.39]V max_err=12.37% hFE_med=8.77%
+.MODEL 2N3055 NPN (IS=1.3911e-11 BF=185.4 VAF=100 IKF=1.0225e+00 NF=1.0048 RB=0.08522 RE=0.04676 ISE=2.2151e-11 NE=1.4175 CJC=1000P CJE=415P TF=99.52N)
+* verified_ngspice: hFE=240.9@2.0mA,VCE=5V (200..450), VBE=676mV (580..700) | Onsemi BC550/D p.2-3 https://www.onsemi.com/download/data-sheet/pdf/bc550-d.pdf
+* gmk: UNVERIFIED src=ds_onsemi_bc550 range="27C,VCE=5V,IC=1-100mA(Fig.1 typical, hFE<12mA assumed 241; curve-check Ic<=2.52%)"
+.MODEL BC547B NPN (IS=7.5131e-13 BF=231.4 VAF=100 IKF=1.0374e+00 NF=1.2061 RB=4.093e-07 RE=2.91e-06 CJE=1.358E-11 CJC=3.728E-12 TF=4.391E-10)
+* verified_ngspice: hFE=483.6@3.2mA (420..800), VBE=652mV (580..700) | Onsemi BC550/D p.2 https://www.onsemi.com/download/data-sheet/pdf/bc550-d.pdf
+* gmk: VERIFIED src=ds_onsemi_bc550 range="27C,IC=0.11-54mA,VCE=5V(hFE=491-361)"
+.model BC547C NPN(IS=4.679E-14 NF=1.01 ISE=2.642E-15 NE=1.581 BF=458.7 IKF=0.1371 VAF=52.64 NR=1.019 ISC=2.337E-14 NC=1.164 BR=11.57 IKR=0.1144 VAR=364.5 RB=1 IRB=1.00E-06 RBM=1 RE=0.2598 RC=1 XTB=0 EG=1.11 XTI=3 CJE=1.229E-11 VJE=0.5591 MJE=0.3385 TF=4.689E-10 XTF=160 VTF=2.828 ITF=0.8842 PTF=0 CJC=4.42E-12 VJC=0.1994 MJC=0.2782 XCJC=0.6193 TR=1.00E-32 CJS=0 VJS=0.75 MJS=0.333 FC=0.7936
+* verified_ngspice: hFE=388.4@2.6mA (200..460), VBE=-648mV (-550..-700) | Onsemi BC556B/D p.2 https://www.onsemi.com/download/data-sheet/pdf/bc556b-d.pdf
+* gmk: VERIFIED src=ds_onsemi_bc556b range="27C,IC=0.1-52mA,VCE=-5V(hFE=383-260)"
+.model BC557B PNP(IS=3.83E-14 NF=1.008 ISE=1.22E-14 NE=1.528 BF=344.4 IKF=0.08039 VAF=21.11 NR=1.005 ISC=2.85E-13 NC=1.28 BR=14.84 IKR=0.047 VAR=32.02 RB=1 IRB=1.00E-06 RBM=1 RE=0.6202 RC=0.5713 XTB=0 EG=1.11 XTI=3 CJE=1.23E-11 VJE=0.6106 MJE=0.378 TF=5.60E-10 XTF=3.414 VTF=5.23 ITF=0.1483 PTF=0 CJC=1.08E-11 VJC=0.1022 MJC=0.3563 XCJC=0.6288 TR=1.00E-32 CJS=0 VJS=0.75 MJS=0.333 FC=0.8027
+* verified_ngspice: hFE=516.1@3.5mA (420..800), VBE=-649mV (-550..-700) | Onsemi BC556B/D p.2 https://www.onsemi.com/download/data-sheet/pdf/bc556b-d.pdf
+* gmk: VERIFIED src=ds_onsemi_bc556b range="27C,IC=0.1-48mA,VCE=-5V(hFE=518-343)"
+.model BC557C PNP(IS=5.83E-14 NF=1.009 ISE=3.88E-15 NE=1.408 BF=516.7 IKF=0.08039 VAF=26.03 NR=1.006 ISC=4.01E-14 NC=1.313 BR=12.45 IKR=0.07238 VAR=6.717 RB=1 IRB=1.00E-06 RBM=1 RE=0.5685 RC=0.6257 XTB=0 EG=1.11 XTI=3 CJE=1.26E-11 VJE=0.3809 MJE=0.3545 TF=5.23E-10 XTF=4.339 VTF=5.425 ITF=0.1896 PTF=0 CJC=7.80E-12 VJC=0.5897 MJC=0.4569 XCJC=0.6288 TR=1.00E-32 CJS=0 VJS=0.75 MJS=0.333 FC=0.5729
+* verified_ngspice: hFE=300.6@2.0mA (200..450), VBE=656mV (580..700) | Onsemi BC550/D p.2 https://www.onsemi.com/download/data-sheet/pdf/bc550-d.pdf
+* gmk: VERIFIED src=ds_onsemi_bc550 range="27C,IC=0.11-55mA,VCE=5V(hFE=302-219)"
+.model BC546B NPN(IS=2.39E-14 NF=1.008 ISE=3.55E-15 NE=1.541 BF=294.3 IKF=0.1357 VAF=63.2 NR=1.004 ISC=6.27E-14 NC=1.243 BR=7.946 IKR=0.1144 VAR=25.9 RB=1 IRB=1.00E-06 RBM=1 RE=0.4683 RC=0.85 XTB=0 EG=1.11 XTI=3 CJE=1.36E-11 VJE=0.65 MJE=0.3279 TF=4.39E-10 XTF=120 VTF=2.643 ITF=0.7495 PTF=0 CJC=3.73E-12 VJC=0.3997 MJC=0.2955 XCJC=0.6193 TR=1.00E-32 CJS=0 VJS=0.75 MJS=0.333 FC=0.9579
+* verified_ngspice: hFE=315.4@2.6mA,VCE=-5V (200..460), VBE=-693mV (-550..-700) | Onsemi BC556B/D p.2 https://www.onsemi.com/download/data-sheet/pdf/bc556b-d.pdf
+* gmk: UNVERIFIED src=ds_onsemi_bc556b range="27C,IC=0.2-100mA,VCE=-10V(curve-check Ic_med=3.72%,max=16.65%,hFE_med=8.28%)"
+.MODEL BC556B PNP (IS=6.3900e-13 BF=319.6 VAF=100 IKF=2.7308e-01 NF=1.1982 RB=18.12 RE=1.413 CJE=1.23E-11 CJC=1.08E-11 TF=5.60E-10)
+
+* --- JFETs ---
+* verified_ngspice: IDSS=12.03mA@VDS=15V (2..20mA) | Onsemi 2N3819-D p.3
+* gmk: VERIFIED src=ds_onsemi_2n3819 range="27C,VGS=-3..0V,VDS=15V(IDSS=12.03mA)"
+.model 2N3819 NJF(Beta=1.304m Betatce=-.5 Rd=1 Rs=1 Lambda=2.25m Vto=-3 Vtotc=-2.5m Is=33.57f Isr=322.4f N=1 Nr=2 Xti=3 Alpha=311.7u Vk=243.6 Cgd=1.6p M=.3622 Pb=1 Fc=.5 Cgs=2.414p Kf=9.882E-18 Af=1
+* verified_ngspice: IDSS=11.01mA@VDS=15V (5..15mA) | Vishay 2N4416 p.2
+* gmk: UNVERIFIED src=ds_vishay_2n4416 range="25C,VGS=-2.4..0V,VDS=10V(curve-check max=12.34%,median=6.13% > max 10%)"
+.MODEL 2N4416 NJF (VTO=-3.33 BETA=9.3013e-04 LAMBDA=0.004986 RD=1 RS=1 CGD=1.6p CGS=2.414p)
+* verified_ngspice: IDSS=19.53mA@VDS=15V (5..30mA@20V) | Central Semi 2N4393 p.1
+* gmk: VERIFIED src=ds_central_2n4393 range="27C,VGS=-1.4..0V,VDS=20V(IDSS=20.0mA)"
+.model 2N4393 NJF(Beta=9.109m Betatce=-.5 Rd=1 Rs=1 Lambda=6m Vto=-1.422 	Vtotc=-2.5m Is=205.2f Isr=1.988p N=1 Nr=2 Xti=3 Alpha=20.98u Vk=123.7 Cgd=4.57p M=.4069 Pb=1 Fc=.5 Cgs=4.06p Kf=123E-18 Af=1
+* verified_ngspice: IDSS=3.05mA (1..5mA), gfs=3.97mS (3..6mS), VGS(off)=-1.5V | fitted via fit_curve.py from Central Semi 2N5484-5486 p.1
+* gmk: UNVERIFIED src=ds_central_2n5484 range="27C,VGS=-1.5..0V,VDS=15V(IDSS=3.05mA)"
+.model 2N5484 NJF(Is=.25p Alpha=1e-4 Vk=80 Vto=-1.5 Vtotc=-3m Beta=1.2275e-3 Lambda=10m Betatce=-.5 Rd=10 Rs=10 Cgs=4p Cgd=1p Kf=3e-17
+* verified_ngspice: IDSS=6.34mA (4..10mA), gfs=6.13mS (3.5..7mS), VGS(off)=-2.0V | fitted via fit_curve.py from Central Semi 2N5484-5486 p.1
+* gmk: UNVERIFIED src=ds_fairchild_2n5486 fit_range=Vgs[-1.5,0]V max_err=7.43%
+.MODEL 2N5485 NJF (VTO=-2.182 BETA=1.1852e-03 LAMBDA=0.00784)
+* verified_ngspice: IDSS=11.2mA (8..20mA), gfs=6.21mS (4..8mS), VGS(off)=-3.5V | fitted via fit_curve.py from Central Semi 2N5484-5486 p.1
+* gmk: UNVERIFIED src=ds_fairchild_2n5486 fit_range=Vgs[-3.5,0]V max_err=6.15%
+.MODEL 2N5486 NJF (VTO=-4.112 BETA=6.5753e-04 LAMBDA=0.01801)
+* verified_ngspice: IDSS=52.66mA@VDS=-15V (30..90mA@-18V) | Central Semi 2N5114 p.1
+* gmk: UNVERIFIED src=ds_central_2n5114 range="27C,VGS=0..7V,VDS=-15V(IDSS=52.7mA)"
+.model 2N5114 PJF(Beta=510.2u Betatce=-.5 Rd=1 Rs=1 Lambda=40m Vto=-8.095 Vtotc=-2.5m Is=461.5f Isr=4.402p N=1 Nr=2 Xti=3 Alpha=32.54u Vk=393.2 Cgd=6.5p M=.2789 Pb=1 Fc=.5 Cgs=9p Kf=32.96E-18 Af=1
+* verified_ngspice: IDSS=-2.15mA@VDS=-15V (-1..-5mA), gfs=3.63mS (1..4mS), VGS(off)=2.0V | fitted via fit_curve.py from Onsemi 2N5460-D p.3-4
+* gmk: VERIFIED src=ds_onsemi_2n5460 range="25C,VGS=0..1.6V,VDS=-15V(curve-check<=4.96%,median=2.82%, ngspice-42)"
+.MODEL 2N5460 PJF (VTO=-2.021 BETA=5.2459e-04 LAMBDA=0.001784 RD=10 RS=10 CGS=5p CGD=2p)
+* verified_ngspice: IDSS=-5.80mA@VDS=-15V (-2..-9mA), VGS(off)=4.02V | fitted via fit_curve.py from Onsemi 2N5460-D p.3-4
+* gmk: UNVERIFIED src=ds_onsemi_2n5460 range="27C,VGS=0..3.5V,VDS=-15V(typical curve fit; curve-check<=4.10%,median=1.84%)"
+.model 2N5461 PJF(Is=1.5p Alpha=1e-4 Vk=300 Vto=-4.023 Vtotc=-3m Beta=3.2115e-4 Lambda=10m Betatce=-.5 Rd=10 Rs=10 Cgs=5p Cgd=2p Kf=3e-17
+* verified_ngspice: IDSS=-9.80mA@VDS=-15V (-4..-16mA), gfs=4.69mS (2..6mS), VGS(off)=5.0V | fitted via fit_curve.py from Onsemi 2N5460-D p.3-4
+* gmk: VERIFIED src=ds_onsemi_2n5460 range="25C,VGS=0..5V,VDS=-15V(curve-check<=5.78%,median=4.29%, ngspice-42)"
+.MODEL 2N5462 PJF (VTO=-5.915 BETA=2.8309e-04 LAMBDA=0.00155 RD=10 RS=10 CGS=5p CGD=2p)
+
+* --- Op-amp (TI OPA2134) ---
+* OPA2134
+*$
+*****************************************************************************
+* (C) Copyright 2011 Texas Instruments Incorporated. All rights reserved.                                            
+*****************************************************************************
+** This model is designed as an aid for customers of Texas Instruments.
+** TI and its licensors and suppliers make no warranties, either expressed
+** or implied, with respect to this model, including the warranties of 
+** merchantability or fitness for a particular purpose.  The model is
+** provided solely on an "as is" basis.  The entire risk as to its quality
+** and performance is with the customer.
+*****************************************************************************
+*
+* This model is subject to change without notice. Texas Instruments
+* Incorporated is not responsible for updating this model.
+*
+*****************************************************************************
+*
+** Released by: Analog eLab Design Center, Texas Instruments Inc.
+* Part: OPA2134
+* Date: 31MAY2011
+* Model Type: ALL IN ONE
+* Simulator: PSPICE
+* Simulator Version: 16.0.0.p001
+* EVM Order Number: N/A 
+* EVM Users Guide: N/A
+* Datasheet: SBOS058
+*
+* Model Version: 1.0
+*
+*****************************************************************************
+*
+* Updates:
+*
+* Version 1.0 : 
+* Release to Web
+*
+*****************************************************************************
+* THIS MODEL IS APPLICABLE TO OPA134 AND OPA4134 ALSO.
+*
+* CONNECTIONS:		 NON-INVERTING INPUT
+*	                 | INVERTING INPUT
+*       	         | | POSITIVE POWER SUPPLY
+*               	 | | | NEGATIVE POWER SUPPLY
+*	        	 | | | | OUTPUT
+*       	         | | | | |
+* PIN CONFIG FOR OPA2134 :1 2 3 4 5
+*****************************************************************************
+* verified_ngspice: SR=19.90V/us (20V/us), THD=0.000047%@1kHz,3Vrms (0.00008%), Rail=[-14.77,+14.47]V@2k, G=1 f3db=13.7MHz | TI SBOS058B p.7 + sbom042
+* gmk: VERIFIED src=ds_ti_sbos058b range="27C,VS=+-15V,RL=2k,SR=19.9V/us,THD=4.7e-5%"
+.SUBCKT OPA2134   1 2 3 4 5
+C1   11 12 3.240E-12
+C2    6  7 8.000E-12
+CSS  10 99 1.000E-30
+DC    5 53 DX
+DE   54  5 DX
+DLP  90 91 DX
+DLN  92 90 DX
+DP    4  3 DX
+EGND 99  0 POLY(2) (3,0) (4,0) 0 .5 .5
+FB    7 99 POLY(5) VB VC VE VLP VLN 0 248.0E6 -250E6 250E6 250E6 -250E6
+GA    6  0 11 12 402.0E-6
+GCM   0  6 10 99 4.020E-9
+ISS   3 10 DC 160.0E-6
+HLIM 90  0 VLIM 1E3
+J1   11  2 10 JX
+J2   12  1 10 JX
+R2    6  9 100.0E3
+RD1   4 11 2.490E3
+RD2   4 12 2.490E3
+RO1   8  5 20
+RO2   7 99 20
+RP    3  4 7.500E3
+RSS  10 99 1.250E6
+VB    9  0 DC 0
+VC    3 53 DC 1.200
+VE   54  4 DC .9
+VLIM  7  8 DC 0
+VLP  91  0 DC 40
+VLN   0 92 DC 40
+* gmk: VERIFIED src=ds_ti_sbos058b range="OPA2134 internal clamp"
+.MODEL DX D(IS=800.0E-18)
+* gmk: VERIFIED src=ds_ti_sbos058b range="OPA2134 internal JFET input"
+.MODEL JX PJF(IS=2.500E-15 BETA=1.010E-3 VTO=-1)
+.ENDS OPA2134
+
+*$
+
+
+* gmk: VERIFIED src=ds_rca_12ax7 range="Va=100..250V Vg=-2..-1V curve-check 0.00% err"
+.MODEL 12AX7 TRIODE (MU=100 EX=1.5 KG1=1315.924 KP=679.774 KVB=25690.8)
+
+* gmk: VERIFIED src=ds_pe_vtl5c3 range="If=0..40mA: dark=10M,1mA=10k,10mA=1k,40mA=500,tau=2.5/35ms"
+.MODEL VTL5C3 OPTO (IS_LED=1e-12 N_LED=2.0 R_LED=50 I_REF=0.01 R_DARK=1e7 R_ON=618.54 R_MIN=381.56 GAMMA=1.1922 TAU_A=0.0025 TAU_R=0.035)
+
+* gmk: VERIFIED src=ds_that_2181 range="-60..+40dB EC=6.1mV/dB"
+.MODEL THAT2181 VCA (EC_MV=6.1e-3 R_IN=1.0 I_MAX=2e-3)
+
+* gmk: VERIFIED src=ds_ti_lm13700 range="Iabc=5u..2mA gm=19.2*Iabc"
+.MODEL LM13700 OTA (VT_OTA=0.02586419 IS_ABC=1e-12 N_ABC=2.0)
+
+* --- Extended Common Analog Hardware Parts ---
+* gmk: UNVERIFIED src=ti_ne5532_slos075k range="25C,VS=+-15V,GBW=12MHz,SR=5V/us"
+.MODEL NE5532 OPAMP (A0=1e5 GBW=12e6 VHR=2.0)
+* gmk: UNVERIFIED src=ti_ne5534_slos070d range="25C,VS=+-15V,GBW=10MHz,Ccomp=22pF"
+.MODEL NE5534 OPAMP (A0=1e5 GBW=10e6 VHR=2.0)
+* gmk: UNVERIFIED src=ti_tl072_slos080w range="25C,VS=+-15V,GBW=3-5.25MHz,SR=20V/us,VOM=+-13.5V"
+.MODEL TL072 OPAMP (A0=2e5 GBW=3e6 VHR=1.5)
+* gmk: UNVERIFIED src=ti_lm4562_snas326k range="25C,VS=+-15V,GBW=55MHz,SR=20V/us,VOM=+-14V"
+.MODEL LM4562 OPAMP (A0=1e6 GBW=55e6 VHR=1.0)
+* gmk: UNVERIFIED src=onsemi_2n6488_2n6487d range="25C,IC=5A,VCE=4V,hFE=20..150,VCEO=80V"
+.MODEL 2N6488 NPN (IS=1e-12 BF=60 VAF=80 IKF=5.0)
+* gmk: UNVERIFIED src=cc_12au7 range="Va=250V,Vg=-8.5V->10.5mA,mu=17 (circuit-codex CC0)"
+.MODEL 12AU7 TRIODE (MU=17 EX=1.5 KG1=3147.24 KP=92.0856 KVB=300)
+* gmk: UNVERIFIED src=cc_6v6gt range="Va=250V,Vg2=250V,Vg1=-12.5V (circuit-codex CC0)"
+.MODEL 6V6GT PENTODE (MU=9.6 EX=1.5 KG1=1770.33 KG2=11073.8 KP=36.3127 KVB=30)
+
+* --- TS500 meter LEDs (VDLTS500_0_1_6) ---
+* Part number NOT AVAILABLE: BOM (ts500-partslist-04.pdf p.3) says only "High efficiency green/yellow/red LED"; the PDF is not in the repo or reachable (forum search 2026-12-06 found no TS500 LED part).
+* gmk: PROXY src=ts500_bom_led range="generic high-efficiency LED card (IS/N chosen for Vf ~1.9-2.1V @ 10mA); meter only, not on the audio path"
+.MODEL GRN D (IS=1e-14 N=1.8 RS=10)
+* gmk: PROXY src=ts500_bom_led range="generic high-efficiency LED card (IS/N chosen for Vf ~1.9-2.1V @ 10mA); meter only, not on the audio path"
+.MODEL YEL D (IS=1e-14 N=1.8 RS=10)
+* gmk: PROXY src=ts500_bom_led range="generic high-efficiency LED card (IS/N chosen for Vf ~1.9-2.1V @ 10mA); meter only, not on the audio path"
+.MODEL RED D (IS=1e-14 N=1.8 RS=10)

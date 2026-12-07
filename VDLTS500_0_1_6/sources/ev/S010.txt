@@ -1,0 +1,6 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/en/dynamics/9-ts500-tape-simulator-for-500-series.html
+# tool: WebFetch, condensed answer; the tool returned a stored copy 
+
+TS500 product page. 100% analog tape emulation, input and output transformers, pure Class A output stage. Chain: input transformer, variable-gain input, pre-emphasis, recording amp, constant-current-driven tape head, playback amp, NAB de-emphasis, Class A output. Controls: DRIVE, speed 7.5/15/30 ips, saturation light/medium/heavy, BIAS/EQ left/centre/right, Bypass OFF/MUTE/ON, peak meter with clip LED, OUTPUT. Circuit notes name U1-U13, Q1, D1/D2, SW1, HD1 (iron-core head-simulation inductor), U6-U8 analog switches.
+NOT on page: V/FS or any level figure, THD, frequency-response dB range, noise, impedance, supply requirements, LED part number (generic 'LED's' only). THD: none. DCR: none.

@@ -1,0 +1,82 @@
+# evidence re-run 2026-12-07 in VDLTS500_0_1_6/ (original lost); first 80 hits of 80+ shown
+$ grep -rnIE 'HD1|TP2|TP3|T1|OEP|Z3002|MU524|DCR|Z3002E|THD|T2|A262A2E' --include=*.md --include=*.tsv --include=*.net --include=*.csv --include=*.lib --include=*.h .
+./sync_map.tsv:3:RHD0	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	1.043
+./sync_map.tsv:4:RHS1	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	13.355
+./sync_map.tsv:5:LHS1	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0018038
+./sync_map.tsv:6:RHS2	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	23.684
+./sync_map.tsv:7:LHS2	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.00093454
+./sync_map.tsv:8:RHS3	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	83.026
+./sync_map.tsv:9:LHS3	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0010462
+./sync_map.tsv:10:RHS4	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	7.9019
+./sync_map.tsv:11:LHS4	-	tests/L34_PHASE_ANALYSIS.txt: Foster realisation of flat JPK TP3/TP2 (c=kHeadC 0.5099 FIT, JPK topic 83/134 TP3/TP2); coil value itself not measured	UNVERIFIED	0.0035797
+./sync_map.tsv:12:T1_LM	-	DECISIONS.md T1: Z3002E datasheet 61.2 H @100 Hz (part inferred from board photo/MU524 list)	UNVERIFIED	61.2
+./sync_map.tsv:17:kLoadAssumed	-	DECISIONS.md Gap 'Tải sau T2': RL 10 kOhm typical balanced input (header constant, not a netlist part)	UNVERIFIED	10000
+./source/RawBlocks.h:2:// Chain (sheets 1-3): T1/U1b -> U1a DRIVE -> U2a pre-emphasis -> SW1 clamp -> U3b -> 5x620R -> HD1 -> U2b playback
+./source/RawBlocks.h:3://                     -> U10a head bump -> U10b low-pass -> U11a de-emphasis -> U12a/Q1/T2.
+./source/RawBlocks.h:19:    bool coreFit=ts500::kHd1CoreFit;   // target-fit layer switch (HD1 core saturation)
+./source/RawBlocks.h:49:        g1b=R60/(kT1SecDcr+R1+R2)*(kT1SecDcr+R1+R2)/(kSourceOhms+kT1PriDcr+kT1SecDcr+R1+R2);   // T1 DCR divider x U1b (mid-band)
+./source/RawBlocks.h:58:        double v=t1.run(double(x)*kVoltsPerFS);                // XLR volts -> T1 core voltage (OEP Z3002)
+./source/RawBlocks.h:59:        v=rail(R60/(kT1SecDcr+R1+R2)*v,kRailOpV);              // U1b (T1 secondary DCR + R1+R2 input)
+./source/RawBlocks.h:72:        const double vu2=double(mw[0])*lo+double(mw[1])*mid+double(mw[2])*hi;   // U3b out = TP2
+./source/RawBlocks.h:73:        const double h=coil.run(vu2)/kRailBufV;                   // HD1 current, 1.0 = U3b clip level
+./source/RawBlocks.h:74:        const double m=coreFit?coreSat*std::tanh(h/coreSat):h;   // HD1 core saturation [target-fit, UNVERIFIED]
+./source/RawBlocks.h:76:        const double pb=headGain*(vu2+kRailBufV*e);               // U2b out = TP3: linear part flat, core error added
+./source/RawBlocks.h:86:        return float(ca*(kOutStageGain/2.0)*outNorm);          // T2 1:2
+./source/Ts500Circuit.h:124:// HD1 coil (0.1.3). U2b (R19 -> R20 || 4 x (Rk+Ck)) is the designer's inverse of the coil divider rho(s) = Zc/(Rs+Zc),
+./source/Ts500Circuit.h:126:// Zc -> infinity at HF; the hardware (TP3/TP2 = 0.45 at 1 kHz) gives c ~ 0.47: Zc ~ 1 ohm DC, ~25 ohm at 1 kHz, -> c/(1-c) Rs at HF.
+./source/Ts500Circuit.h:127:// Coil current, normalised to TP2/kRailBufV: h(s) = 1 - rho(s) = (1-c) + c sum_k (Gk/Ginf)/(1+s Rk Ck).
+./source/Ts500Circuit.h:135:// T1 (0.1.6): source + primary DCR -> core (L0, cubic saturation) -> secondary DCR -> R1+R2 into U1b virtual ground.
+./source/Ts500Circuit.h:139:    void prepare(double fs) noexcept {K=0.5/fs;gs=1.0/(kSourceOhms+kT1PriDcr);
+./source/Ts500Circuit.h:140:        den=gs+1.0/(kT1SecDcr+R1+R2)+K/kT1L;phi=vp=0;}
+./source/Ts500Circuit.h:141:    double run(double x) noexcept {const double v=(x*gs-(phi+K*vp)/kT1L-kT1Cubic*phi*phi*phi)/den;phi+=K*(v+vp);vp=v;return v;}
+./source/Ts500Circuit.h:144:// HD1 core: Prandtl-Ishlinskii with uniform density = Rayleigh law (B = mu_i H +/- hysteresis); returns B(h) - h.
+./source/Ts500Circuit.h:169:// flat linear part c*headGain*TP2:  TP3 = c hG [TP2 + kRailBufV A(s) n],  A(s) = 1/(1-rho(s)) - (r0/c) Zf(s)/Zf_inf,
+./source/ModelData.h:13:inline constexpr double R1=6200,R2=3900,R60=10000;                    // T1 1:1 -> U1b
+./source/ModelData.h:40:// U12a x2 + T2 1:2 [V ratio; transformer modelled ideal: no spec published]
+./source/ModelData.h:43:// Iq = 1.25 V / R42 39R = 32 mA. TP7 sees T2 primary: 5.2 ohm + (23 ohm + R43 1k || RL)/4 (DCR: JPK, forum topic 304).
+./source/ModelData.h:46:inline constexpr double R42=39,R43=1000,kT2PriDcr=5.2,kT2SecDcr=23.0,kLoadAssumed=10000;
+./source/ModelData.h:48:inline constexpr double kClassANegV=kClassAIq*(kT2PriDcr+(kT2SecDcr+R43*kLoadAssumed/(R43+kLoadAssumed))/4.0);
+./source/ModelData.h:51:// Buffers U3a/U4/U5 (5 x 620R into HD1) = TP2 = U3b out: setup guide step 5, TP2 6.5 VAC = 3 dB below clip -> 13.0 V [V anchor].
+./source/ModelData.h:59:// T1 = OEP Z3002 family [I: line input 1:1 10k:10k mu-metal can on the board photo; same part named in Sound Skulptor
+./source/ModelData.h:60:// MU524 parts list (Z3002C); JPK on GroupDIY: input primary DCR "2.2k" from XLR]. Z3002E datasheet [V]: DCR 2k1 / 2k2,
+./source/ModelData.h:61:// 61.2 H @ 100 Hz 0.27 V, 20 Hz-20 kHz +-0.2 dB, THD 1% max @ +20 dB. DCR divider into R1+R2 = -3.1 dB: explains
+./source/ModelData.h:63:// Core: i_m = phi/L + a phi^3, a fitted to 1% THD @ +20 dBu, 20 Hz [I: low end of spec range], 10k source/load.
+./source/ModelData.h:64:inline constexpr double kT1PriDcr=2100,kT1SecDcr=2200,kT1L=61.2,kT1Cubic=0.75186,kSourceOhms=50.0;   // source [U]
+./source/ModelData.h:65:inline constexpr double kInputDcHz=1.0;   // unused since 0.1.6 (T1 magnetising inductance gives the LF corner)
+./source/ModelData.h:66:// HD1 "simulation coil" = small EI iron-core inductor (assembly guide picture; designer: "actual iron core inductor ...
+./source/ModelData.h:69:// Circuit layer (HD1 linear, pending HD1 value in netlist):
+./source/ModelData.h:70://   kHeadC [FIT on JPK TP3/TP2 1 kHz]: coil divider rho = c Zf_inf Y(s) -> Rdc ~1.1 ohm, 7.4 mH @100 Hz, 3.6 mH @1 kHz.
+./source/ModelData.h:73://   Data constrain Hs >= ~1.4 only (cost flat above 1.7): HD1 is near-linear in TP2 2-6 VAC; above that extrapolated.
+./netlist/TS500.net:14:T1 XFMR 1:1 P_TOP=IN_HOT P_BOTTOM=IN_COLD S_TOP=T1_SEC S_BOTTOM=0V
+./netlist/TS500.net:18:R1 R 6k2 1=T1_SEC 2=BYPASS
+./netlist/TS500.net:55:TP2 TESTPOINT - 1=HEAD_DRV_U4A
+./netlist/TS500.net:56:# HD1 simulation coil (L37, 2026-12-07): Foster R-L ladder, NOT a fixed R+L. U2b inverts the head divider (rho = c Zf_inf Y(s), c = kHeadC 0.5099 FIT on JPK TP3/TP2) so JPK's flat TP3/TP2 (-6.94 dB
+./netlist/TS500.net:57:RHD0 R 1.043 1=HEAD_NODE 2=HD1_A
+./netlist/TS500.net:58:RHS1 R 13.355 1=HD1_A 2=HD1_B
+./netlist/TS500.net:59:LHS1 L 0.0018038 1=HD1_A 2=HD1_B
+./netlist/TS500.net:60:RHS2 R 23.684 1=HD1_B 2=HD1_C
+./netlist/TS500.net:61:LHS2 L 0.00093454 1=HD1_B 2=HD1_C
+./netlist/TS500.net:62:RHS3 R 83.026 1=HD1_C 2=HD1_D
+./netlist/TS500.net:63:LHS3 L 0.0010462 1=HD1_C 2=HD1_D
+./netlist/TS500.net:64:RHS4 R 7.9019 1=HD1_D 2=0V
+./netlist/TS500.net:65:LHS4 L 0.0035797 1=HD1_D 2=0V
+./netlist/TS500.net:89:TP3 TESTPOINT - 1=PLAYBACK_OUT
+./netlist/TS500.net:154:R40 R 5k6 1=OUTPUT_FB_SUM 2=T2_DRIVE
+./netlist/TS500.net:155:R41 R 33R 1=Q1_EMITTER 2=T2_DRIVE
+./netlist/TS500.net:156:C54 C 47p 1=OUTPUT_FB_SUM 2=T2_DRIVE
+./netlist/TS500.net:157:U13 REG_ADJ LM1086 IN=T2_DRIVE OUT=OUTPUT_SINK_OUT ADJ=V-
+./netlist/TS500.net:159:TP7 TESTPOINT - 1=T2_DRIVE
+./netlist/TS500.net:160:T2 XFMR 1:2 P1_TOP=T2_DRIVE P1_BOTTOM=0V P2_TOP=T2_DRIVE P2_BOTTOM=0V S1_TOP=OUT_HOT S1_BOTTOM=T2_SERIES S2_TOP=T2_SERIES S2_BOTTOM=OUT_COLD
+./netlist/TS500.net:162:R44 R 4k7 1=T2_DRIVE 2=BUS_FEED
+./DECISIONS.md:16:| TS500 r3 HD1 Foster | `netlist/TS500.net` | 278d31f2 | 2026-12-06 | TS500 golden r2 |
+./DECISIONS.md:27:- Mốc mức của donor: setup guide TP2 6.5 VAC = 3 dB dưới clip (13 V pk); 0 dBFS = +22 dBu.
+./DECISIONS.md:33:| HD1 bão hòa lõi trên TP2 6 VAC | HD1, mức đỏ | Sweep TP3/TP2 theo mức ở 100 Hz trên một máy | tanh `kCoreSatH` 2.725 [target-fit, UNVERIFIED, tắt được] |
+./DECISIONS.md:34:| HD1 Rayleigh/hysteresis mức rất thấp ("expander", topic 329) | HD1, đuôi reverb | TP3/TP2 ở TP2 0.1–1 VAC | tắt (η = 0; dữ liệu cho η ≤ ~0.10) |
+./DECISIONS.md:35:| HD1 giá trị chưa có trong netlist | HD1 | HW ghi Rdc/L vào netlist | `kHeadC` 0.5099 trong DSP |
+./DECISIONS.md:36:| T1: OEP Z3002 [I: ảnh board, MU524 parts list, DCR 2.2k] — ĐÓNG 0.1.6 | I/O | — | Z3002E datasheet: DCR 2k1/2k2, 61.2 H, THD 1% @ +20 dBu (giả định 20 Hz) |
+./DECISIONS.md:37:| T2 part (không khớp A262A2E, VTB1847, CMOQ-2S) | class A LF | Số part | DCR 5.2/23 Ω cho tải class A; lõi lý tưởng (kéo từ ~0 Ω) |
+./DECISIONS.md:38:| Tải sau T2 | class A ngưỡng âm | Thiết bị của người dùng | 10 kΩ |
+./DECISIONS.md:43:### HD1 + U2b — PASS (netlist TS500 golden r2)
+./DECISIONS.md:45:- Thay đổi: "U2b nghịch đảo đúng coil, tỷ số 1" → tỷ số c: ρ(s) = c·Zf∞·Y(s). `kHeadC` 0.5099 (fit trên JPK TP3/TP2 1 kHz). Suy ra HD1: Rdc ≈ 1.1 Ω, 7.4 mH @100 Hz → 3.6 mH @1 kHz.
+./DECISIONS.md:46:- Lõi: tanh `kCoreSatH` 2.725, fit bình phương nhỏ nhất trên tilt Christoph + SAT Mid/Lo, Hi/Lo (5 máy). Hàm cost phẳng khi Hs > 1.7: dữ liệu chỉ nói HD1 gần tuyến tính ở TP2 2–6 VAC.
+./DECISIONS.md:55:### T1 input transformer — PASS (0.1.6)

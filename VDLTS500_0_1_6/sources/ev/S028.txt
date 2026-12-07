@@ -1,0 +1,90 @@
+# source: https://www.soundskulptor.com/forum/index.php?topic=83.0
+# class: bench  fetched: 2026-12-07  plan: P9400
+# capture: tool=kit-fetch status=200 via=direct attempts=direct:200:2197B text_bytes=2197 img_content=0 body_sha=e7d01f4a7ea183b7a349e0ca270a382562317c0cb4262ef86bc613550a395a82
+# quote: You can check that your TS500 is functioning correctly by doing these measurements.
+# ---
+Testing your TS500
+ Login
+ Register
+ Menu
+ Login
+ Register
+ Home
+ Help
+ Search
+ Login
+ Register
+ Sound Skulptor forums
+ » 
+ Build help and troubleshooting
+ » 
+ TS500 Tape Simulator
+ Testing your TS500
+« previous next »
+ Print
+Pages: [1] 
+ Author
+ Topic: Testing your TS500
+March 25, 2021, 05:49:56 PM
+ Read 7668 times
+ JPK
+Administrator
+Hero Member
+Posts: 1500
+Karma: +45/-0
+ Testing your TS500
+You can check that your TS500 is functioning correctly by doing these measurements.
+The result values are approximate, depending on the quality of your meter, in particular when measuring a 10kHz signal.
+ConditionsSwitch position              Output voltage (VAC)
+input signal = sine 1kHz, 0.4VAC    TAPE SAT on left9.2V
+(on input XLR between pins 2&3)TAPE SAT on center7.4V
+BIAS on rightTAPE SAT on right7.1V
+TS500 ON
+Both pots on 10
+ConditionsSwitch position              Output voltage (VAC)
+Input signal = sine 40 Hz – 0.25VAC  SPEED on 7.5'9.4V
+TAPE SAT on leftSPEED on 15' 8.5V
+BIAS on centerSPEED on 30'7.5V
+Both pots on 10
+ConditionsSwitch position              Output voltage (VAC)
+Input signal = sine 60 Hz – 0.25VAC  SPEED on 7.5'7.5V
+TAPE SAT on leftSPEED on 15' 9.3V
+BIAS on centerSPEED on 30'8.7V
+Both pots on 10
+ConditionsSwitch position              Output voltage (VAC)
+Input signal = sine 80 Hz – 0.25VAC  SPEED on 7.5'5.4V
+TAPE SAT on leftSPEED on 15' 7.9V
+BIAS on centerSPEED on 30'9.3V
+Both pots on 10BIAS on right6.1V
+ConditionsSwitch position              Output voltage (VAC)
+Input signal = sine 10kHz – 0.25VAC  SPEED on 7.5'2.5V
+TAPE SAT on leftSPEED on 15' 4.1V
+BIAS on leftSPEED on 30'5.1V
+Both pots on 10SPEED on 7.5' and BIAS on right 5.1V
+ « Last Edit: May 17, 2021, 08:53:40 AM by JPK »
+ Logged
+JPK
+ Print
+Pages: [1] 
+« previous next »
+ Sound Skulptor forums
+ » 
+ Build help and troubleshooting
+ » 
+ TS500 Tape Simulator
+ Testing your TS500
+SMF spam blocked by CleanTalk
+ SMF 2.0.17 |
+ SMF © 2019, Simple Machines | Powered by SMFPacks WYSIWYG Editor | Terms and Policies
+Sound Skulptor forums © 2026
+Theme by SMF Tricks
+ Login
+ ×
+ Welcome, Guest. Please login or register.
+ 1 Hour
+ 1 Day
+ 1 Week
+ 1 Month
+ Forever
+Login with username, password and session length
+ Login

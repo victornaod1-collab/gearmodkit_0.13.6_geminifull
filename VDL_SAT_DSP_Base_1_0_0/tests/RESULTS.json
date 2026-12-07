@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "pass_": true,
+      "check": "RT source audit source/Transport.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/Compensation.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/PluginProcessor.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/DspCore.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/CubicAdaa.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/RawBlocks.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/Adaa.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/PluginProcessor.cpp",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/ModelData.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate new",
+      "output": "alloc=2 free=0"
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate reset",
+      "output": "alloc=0 free=2"
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate malloc",
+      "output": "alloc=1 free=0"
+    },
+    {
+      "pass_": true,
+      "check": "RT automation/rates/block sizes: zero allocation AND deallocation",
+      "output": "alloc=0 free=0 finite checksum=177.199869"
+    },
+    {
+      "pass_": true,
+      "check": "Bypass PDC exactly 76 samples"
+    }
+  ],
+  "scope": "Core and lexical callback audit; not an instrumented JUCE host/DAW execution. Linux C heap wrapping covers this executable, not arbitrary external shared libraries.",
+  "c_heap_runtime": "linker-wrapped malloc/calloc/realloc/free",
+  "source_sha256": {
+    "source/Transport.h": "00d29d2a810b7685d956cd6030be2b068c4dbfafeb1d1612928f54d102b262dc",
+    "source/Compensation.h": "ab667638bd4186d554d5f966e7e9a48a85ff34ac3fac558a2422837861adbc4e",
+    "source/PluginProcessor.h": "d3a9aaa539dd17b1e02d562cc41002836f571049f4e6eb51cf5432d7405c018a",
+    "source/DspCore.h": "2c6b1253ce69e70faca2909d3c6607b8294e33edf78985884aceb3b770795c2c",
+    "source/CubicAdaa.h": "1814a7902a1925662e3f0cc8ba886e985675ed306e2251eca41780e07607817b",
+    "source/RawBlocks.h": "3683e3e90a7d3f0f8856b15f816be6cdec2cf567ac88ef0ab64e15cc4d3bd3ea",
+    "source/Adaa.h": "c16f56667de0013b9e8199278fd8caf042f5658e24dd738a0d738665a73c6b81",
+    "source/PluginProcessor.cpp": "8303121212bbe7577f5b5aeededf5427af5feea3f5d2eaf2da241cb5e02f9c61",
+    "source/ModelData.h": "7d10f32a3b2d549b6542c3efe9fd8c4b65fae2d185db711efb72b829986abe50"
+  }
+}

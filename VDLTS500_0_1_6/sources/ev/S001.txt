@@ -1,0 +1,10 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/forum/index.php?topic=304.0
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-12-06 11:18 UTC)
+
+Thread: no-output TS500 fault. No HD1/TP2/Z3002/MU524/THD data in the thread.
+- 2022-12-08 hasanova: two TS500 built; one no output, rails +16/-16 VDC ok, peak meter works.
+- 2022-12-10 JPK: check DC on TP7, trace signal TP3..TP7 with AC voltmeter.
+- 2022-12-10 hasanova: 1 kHz 0.4 VAC in, both pots 10: TP3..TP6 ~2.2-2.4 VAC, TP7 4.178 VAC, TP7 0.376 VDC, OUTPUT 26.6 mVAC.
+- 2022-12-11 JPK output-transformer reference: about 5.2 ohm TP7 to 0V, about 23 ohm output hot to cold (DCR T2).
+- 2022-12-22 hasanova: defect in output transformer, replaced, works.

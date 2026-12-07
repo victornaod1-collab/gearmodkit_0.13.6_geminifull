@@ -1,0 +1,18 @@
+{
+  "reader": "C3_ADDON 0.1.0 + C3_LEAN 0.1.0",
+  "definition": "C3-v1",
+  "files": {
+    "legacy.py": "a8437d6428dc0c0efb037fcf1181d47fddae32af7e3c174b01165a651a5fe4c1",
+    "analysis.py": "e4bbc0d211e33792d21552706aeabf9f8946a48624b33bb3d4f78aba731229e4",
+    "reader.py": "dcede6b41044cae6d6474d66b11e2cfcbf49fc7afb0eda3aff41e29d114f49d9",
+    "generator.py": "fe7ce64e3b4b1ab97b6182bcc211272bd4ea949c5f733d470c82f5a9d059dbdd",
+    "selftest.py": "1bdad5d16b1293d33058fe5b0d3ac6103c46f5fd5023c8371e401a0e79ec13d4",
+    "c3.py": "5879793f914c4966040500f6f597f951b19f3a7adb0c357d9a01ca0e195dade1",
+    "sources/capture.py": "5e80a8c6203bdf2f9e5ae4e04f5d96e3068e8c71c8ed397b5ee1131cffe3c69c",
+    "sources/r70_analyze.py": "6099b16f887066694293a11dac4115e889519739c869854c8200de4aed6c403c",
+    "sources/r64_analyze.py": "df683c881f9ed3375a06ecba480e9225259c91124f5c2e14e2d9f18b01492b7f",
+    "sources/measure.py": "6130a9cf207906b0dbd1f3247093889c887d813693f4eb5782c796a68e590efe",
+    "sources/r82_analyze.py": "fe3e9912d387a436966fd799652f30c85534225b878b16685c50a01aa3e0a258",
+    "lean.py": "4e7a8867a2c51c5409013d106b393bf1b525d5577493398b038900e9f036d160"
+  }
+}

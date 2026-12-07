@@ -1,0 +1,11 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/forum/index.php?topic=83.0
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-12-06 11:18 UTC)
+
+JPK 'Testing your TS500': expected output VAC, both pots at 10. No THD, DCR or transformer data (DCR: none).
+T1 1 kHz 0.4 VAC in, BIAS right, TS500 on: TAPE SAT left 9.2, center 7.4, right 7.1 V.
+T2 40 Hz 0.25 VAC in, SAT left, BIAS center: SPEED 7.5 = 9.4, 15 = 8.5, 30 = 7.5 V.
+T3 60 Hz 0.25 VAC: 7.5 = 7.5, 15 = 9.3, 30 = 8.7 V.
+T4 80 Hz 0.25 VAC: 7.5 = 5.4, 15 = 7.9, 30 = 9.3, BIAS right 6.1 V.
+T5 10 kHz 0.25 VAC: 7.5 = 2.5, 15 = 4.1, 30 (BIAS left) = 5.1, 7.5 with BIAS right = 5.1 V.
+Values approximate, depend on meter quality.

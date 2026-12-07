@@ -1,0 +1,6 @@
+# source: https://uk.rs-online.com/web/p/audio-transformers/6675950
+# class: datasheet  fetched: 2026-12-07  plan: -
+# capture: tool=kit-fetch status=BLOCKED attempts=direct:403:0B browser-ua:403:0B wayback:0:0B body_sha=42a37f1e2f7e0e09d8459658532b85cc0cf9dcf52b4bd917328a9bbb69d8ce88
+# ---
+URL https://uk.rs-online.com/web/p/audio-transformers/6675950
+all attempts failed: direct:403:0B browser-ua:403:0B wayback:0:0B

@@ -1,0 +1,8 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/forum/index.php?topic=94.0
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-12-06 13:20 UTC)
+
+Thread 'Testing The Unit For Correct VAC', 2021-04-11..13. Builder Rob repeats the JPK table of topic 83.
+JPK 2021-04-12: level is 0.4 VAC (not 0.04), measure across pins 2-3 of output XLR; 'in Bypass' = bottom switch OFF. TP2/0V only for unit setup.
+Rob readings, pots at 10: 1 kHz 0.384 VAC: SAT left 9.62, center 7.73, right 7.36 VAC. 40 Hz 0.262 VAC: 7.5 = 11.26, 15 = 7.73, 30 = 7.36. 60 Hz 0.262: 9.12 / 11.44 / 10.77. 80 Hz 0.264: 6.59 / 9.63 / 11.38, BIAS right 7.76.
+JPK 2021-04-13: 'I think you are OK'; depends on pot precision and DMM.

@@ -1,0 +1,16 @@
+ref	control	drawing_position	mode	pole_a	a_common_connects_to	pole_b	b_common_connects_to
+SW1	SAT	HI	Hi sat / +	SW1a	-	SW1b	SAT_D3_K
+SW1	SAT	MID	Mid sat / ~	SW1a	-	SW1b	-
+SW1	SAT	LO	Lo sat / -	SW1a	VU1_A	SW1b	-
+SW2	BYPASS	HI	ON	SW2a	DRIVE_OUT	SW2b	D
+SW2	BYPASS	MID	MUTE	SW2a	-	SW2b	-
+SW2	BYPASS	LO	OFF	SW2a	-	SW2b	BYPASS
+SW3	BIAS/EQ	HI	EQ+	SW3a	-	SW3b	V-
+SW3	BIAS/EQ	MID	EQ~	SW3a	-	SW3b	-
+SW3	BIAS/EQ	LO	EQ-	SW3a	V+	SW3b	-
+SW4	SPEED	HI	30 ips	SW4a	V-	SW4b	-
+SW4	SPEED	MID	15 ips	SW4a	-	SW4b	-
+SW4	SPEED	LO	7.5 ips	SW4a	-	SW4b	V+
+SW5	SILK	HI	Silk Red	SW5a	SILK_RED	SW5b	-
+SW5	SILK	MID	Silk Off	SW5a	-	SW5b	-
+SW5	SILK	LO	Silk Blue	SW5a	SILK_BS	SW5b	SILK_BF

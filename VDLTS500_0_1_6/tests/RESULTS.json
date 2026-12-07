@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "pass_": true,
+      "check": "RT source audit source/CubicAdaa.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/Transport.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/DspCore.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/RawBlocks.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/Ts500Circuit.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/ModelData.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/Compensation.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/PluginProcessor.h",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT source audit source/PluginProcessor.cpp",
+      "found": []
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate new",
+      "output": "alloc=2 free=0"
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate reset",
+      "output": "alloc=0 free=2"
+    },
+    {
+      "pass_": true,
+      "check": "RT guard rejects deliberate malloc",
+      "output": "alloc=1 free=0"
+    },
+    {
+      "pass_": true,
+      "check": "RT automation/rates/block sizes: zero allocation AND deallocation",
+      "output": "alloc=0 free=0 finite checksum=178.496688"
+    },
+    {
+      "pass_": true,
+      "check": "Bypass PDC exactly 76 samples"
+    }
+  ],
+  "scope": "Core and lexical callback audit; not an instrumented JUCE host/DAW execution. Linux C heap wrapping covers this executable, not arbitrary external shared libraries.",
+  "c_heap_runtime": "linker-wrapped malloc/calloc/realloc/free",
+  "source_sha256": {
+    "source/CubicAdaa.h": "1814a7902a1925662e3f0cc8ba886e985675ed306e2251eca41780e07607817b",
+    "source/Transport.h": "00d29d2a810b7685d956cd6030be2b068c4dbfafeb1d1612928f54d102b262dc",
+    "source/DspCore.h": "bfe2355cbdcc53b90b9ba13bdf36e957ca6d593a58e728186a2b607d85bf9a98",
+    "source/RawBlocks.h": "8f3713d1a772879229647637e0b63865f8f0bf464d329d5da79722aceddd5062",
+    "source/Ts500Circuit.h": "032fcc5602cbd9e5fd957316e0d1d202f1c7e976a3508373e62a39f45a1c2f44",
+    "source/ModelData.h": "fe481a0ccf5178443e2e147471a50a9a73181ae3f224f7119c4d615837b7dc4f",
+    "source/Compensation.h": "ab667638bd4186d554d5f966e7e9a48a85ff34ac3fac558a2422837861adbc4e",
+    "source/PluginProcessor.h": "8cad3e741d1768703633305f44ee442f11e55985c4e3ee501a8e327840ab4e10",
+    "source/PluginProcessor.cpp": "c5f2fd1a414c43fa341676d2d4eddb5f6dc2ecb5f14491140124f9fac944837b"
+  }
+}

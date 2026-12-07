@@ -1,0 +1,304 @@
+# source: https://www.soundskulptor.com/en/dynamics/9-ts500-tape-simulator-for-500-series.html
+# class: web  fetched: 2026-12-07  plan: -
+# capture: tool=kit-fetch status=200 via=direct attempts=direct:200:10477B text_bytes=10477 img_content=12 body_sha=e7402695b7bf595f38dc28e84a9e3d53ba31bf7e2db4fdec52c65b29ceb99301
+# quote: The TS500 is an analog processor that recreates the sonic imprint of vintage tape recorders.
+# img: sources/ev/S017_img1.jpg sha=48596293e52cb6dcf228fa54c24bbaf71ba56506ef826e69aebd07af21bb6e8e dims=800x800
+# img: sources/ev/S017_img2.jpg sha=9256acb3948cedd7f19f1f2d3c882d5bc7c2036a6d76a2b1a6367d89694d53c8 dims=98x98
+# img: sources/ev/S017_img3.jpg sha=45c4250ea02917f984290818ff89bb3d0304b7c5bdc65e02e6369b0a1a236f87 dims=98x98
+# img: sources/ev/S017_img4.jpg sha=dafd3a2d59abc4a514926f22c242fa888732a90b00e0164535f145ad01c84aa2 dims=648x412
+# img: sources/ev/S017_img5.png sha=e8a22295619673400d25c93c9d669b3d889214076ff0d0ff14a8a70ef732d84d dims=165x446
+# img: sources/ev/S017_img6.jpg sha=dc36ab5a6916f04cd369498622266ca0f5d5d8c1675339a536cb77edf860e063 dims=270x270
+# img: sources/ev/S017_img7.jpg sha=b364caced63428ff98159b35949d901790e77d67a7c470bef8467b261f2cc707 dims=270x270
+# img: sources/ev/S017_img8.jpg sha=c2e43a2ab99b681ac8799154514349a7029045c0dd105f46bce71082dd6bcbcd dims=270x270
+# img: sources/ev/S017_img9.jpg sha=c5c090a5ed900b490a2ebf1c912e8d047443cc5d09c802e661f1cce12aa3684b dims=270x270
+# img: sources/ev/S017_img10.jpg sha=48596293e52cb6dcf228fa54c24bbaf71ba56506ef826e69aebd07af21bb6e8e dims=800x800
+# img: sources/ev/S017_img11.jpg sha=e17f5e4ba83ae1e67949522869bed22719c608825e765a4f77c700e2e226e49b dims=270x270
+# img: sources/ev/S017_img12.jpg sha=6895c450095cbeed314e35c8f8a710074bfe7d241bfb7539ab25fd51853b77f1 dims=270x270
+# ---
+TS500 Tape Simulator for 500 series - DIY Analog Pro Audio
+ Language:
+ English
+ English
+ Français
+ English
+ Français
+ Currency:
+ USD
+ EUR €
+ GBP £
+ USD $
+ EUR €
+ GBP £
+ USD $
+ United States
+ Register
+ Login
+ 
+There are no more items in your cart
+ 0
+ 0
+ 
+ Home
+ 
+ 
+ Products
+ Microphones
+ Mic Preamps & DI
+ Dynamics
+ EQ's
+ Other effects
+ Other studio devices
+ Accessories
+ Contact
+ 
+ 
+ Support
+ Support Forum
+ DIY Guide
+ Useful Calculators
+ Repair service
+ Download & useful links
+ Discontinued products
+ Reviews
+ BLOG
+ Home
+ Products
+ Dynamics
+ TS500 Tape Simulator for 500 series
+ search
+ 
+ 
+TS500 Tape Simulator for 500 series
+ $379.00
+ $379.00
+ VAT incl.
+ $379.00
+ VAT excl.
+The TS500 is an analog processor that recreates the sonic imprint of vintage tape recorders. It provides the roundness, the punch, the compression and the saturation of magnetic tape.
+ Choose Kit or Assembled product
+ Kit
+ Assembled
+ Quantity
+ Add to cart
+ Share
+Share
+ FREE DELIVERY from 900€
+ Secure payments
+via Paypal, Stripe or bank transfer
+ Worldwide shipping 
+on Mondays and Thursdays
+ DIY 100% de succès
+Documentation premium - Forum de support - Service de réparations
+ Description
+ Docs
+ Tech
+ Media
+ Reviews
+TS500 
+The TS500 Tape Simulatoris the successor or the Stereo Tape Simulator. It has been adapted to the API* 500 format with a number of enhancements. It is an analog processor that recreates the sonic imprint of vintage tape recorders. The effect provides the roundness, the punch, the compression and the saturation of magnetic tape. It is a mono unit, two are used for stereo. 
+The TS500 includes the electronics of a vintage tape recorder with input transformer, variable gain input stage, pre-emphasis stage, recording amplifier, constant current driven tape head, playback amplifier, NAB de-emphasis stage and a pure class A output stage driving the output transformer. 
+The TS500 can simulate a tape recorder rolling at 3 different speeds: 7.5 ips, 15 ips and 30 ips. Each speed gives a different frequency response. 
+The tape can be chosen between 3 formulations giving 3 levels of saturation from light to heavy. 
+Highlights 
+100% analog, 
+Faithful and natural simulation, thanks to the close parallelism with the tape recorder models, 
+Zero latency, 
+For studio and live sound, 
+No moving parts, no hiss, no tape wear, no maintenance, 
+Input and output transformers, 
+Pure Class A output stage, 
+3 tape speeds, 
+3 tape formulations, 
+3 recorder frequency response styles, 
+High resolution peak-meter, 
+High grade components. 
+Controls 
+1: DRIVE potentiometer Adjusts the input gain of the TS500. The potentiometer action is directly visible on the peak-meter as well as on the effect intensity. 
+2: Tape speed 7.5"-15"-30" Modifies the bandwidth and the head bump frequency in the way a tape recorder rolling at 7.5, 15, 30 ips would do. 
+3: Tape saturation 3 tape formulations giving 3 saturation levels from light [-] to medium [~] to heavy [+] saturation. 
+4: BIAS/EQDefines how the bias and EQ settings of the recorder will correct the frequency response defaults. 
+Left position (vintage): no correction, you get the head bump and high frequency roll off, 
+Centre position: head bump only, 
+Right position (modern): full correction, no head bump, no roll off. 
+5: Bypass switch 
+OFF: the effect is disconnected. The signal still goes through the input and output transformers, 
+MUTE: output is muted, 
+ON: The effect is on. 
+6: Meter The high resolution meter is a tool that lets you calibrate the simulation and get repeatable results. The clip LED at the top indicates that the signal is clipping in the input stages. 
+7: OUTPUT potentiometer Adjusts the output level and allow compensating the level changes induced by the DRIVE potentiometer. It has no effect on the simulation. 
+What's in the kit? 
+Absolutely everything! 
+Passive components (resistors, capacitors, inductors), 
+2 transformers 
+Active components (diodes, transistors, LED's, IC's), 
+Front panel elements (switches, potentiometers, knobs), 
+Connectors, 
+PCB, 
+Front panel and side panel, 
+All the hardware 
+You bring the solder (use good quality solder, 1mm diameter max) and the Lunchbox. 
+Difficulty level 
+The TS500 is a medium difficulty kit. Nothing very difficult but a rather large number of components and a good density. 
+The setup is simple. It only requires a decent quality AC/DC voltmeter. 
+ Reference 
+ PK010
+Specific References
+Documentation 
+DOCS Code 
+Documents 
+From DOCS-19 
+User manual
+Parts list
+Components layout
+Assembly guide
+Setup guide 
+Schematic
+From DOCS-17 to DOCS-18 
+User manual
+Parts list
+Components layout
+Assembly guide
+Setup guide 
+Schematic
+From DOCS-10 to DOCS-16 
+User manual
+Parts list
+Components layout
+Assembly guide
+Setup guide 
+Schematic
+DOCS-9 
+User manual
+Parts list
+Components layout
+Assembly guide
+Setup guide 
+Schematic
+The TS500 is an analog recreation of a professional tape machine's signal chain, shrunk down into a 500-series module. It doesn't just "filter" the sound; it emulates the physics of magnetic recording, from the transformer iron to the non-linear saturation of the tape formulation itself. 
+1. Input Balancing and Gain 
+The input is unbalanced by a transformer, providing the initial "iron" character. of a high-quality input transformer.
+The signal is first buffered by U1b before hitting the gain controls. 
+Op-amp U1a acts as the primary gain stage. The Drive control (P1) allows you to push the "virtual tape" harder, increasing harmonic distortion as you increase the signal level hitting the circuit. 
+2. Pre-Emphasis and Formulation Simulation 
+Like in a real tape recorder, the signal is "pre-emphasized" (boosted at high frequencies) before being recorded to overcome the noise floor of the tape. 
+U2a applies the specific NAB EQ curve. 
+Tape Formulation Simulation (D1, D2, SW1): Using a soft clipping network, the circuit mimics the "soft-knee" compression and harmonic signature of different tapes. SW1 switches between Lo, Mid, and Hi sat settings, effectively changing the "headroom" of the simulated tape formulation. 
+3. Tape Head Simulation 
+The signal then moves to a driver stage that simulates the recording head.
+Head Driver (U3, U4, U5): A parallel array of op-amps acts as a high-current driver to feed the simulated head. 
+An actual iron core inductor (HD1) is used to simulate the electrical and magnetic behavior of a recording head, including its inductive reactance and core saturation. 
+4. Recovery and De-Emphasis 
+Once the signal has "passed" through the head and tape, it must be decoded.
+U2b applies an inverse EQ curve to the pre-emphasis and simulation head, restoring a flat frequency response while leaving the harmonic character intact.  
+5. Head bumb and frequency response 
+The TS500 uses active filters centered around U9 and U10 to simulate the head bumb and frequency response at different tape speeds.
+The unit uses a quad analog switches (U6, U7, U8) to change RC networks based on the front-panel speed selection. 
+5. Discrete Driver and Output 
+A class A stage made of U12, Q1 and U13 provides the current needed to drive the output transformer. U13 is a constant current generator feeding the power tansistor Q1.
+Transformer T2 balances the signal for the output, adding one last layer of harmonic weight and smoothing out the transients. 
+Indepth review of the TS500 Tape simulator 
+Reviews
+ Write your review
+ Grade 
+ Stuart
+ 07/17/2022
+ Fantastic!
+Brilliant unit. Bought two, easy build and set-up. Adds warmth and squeeze to everything, dial-able saturation. Sounds great on drumbus and mix bus. Thank you!
+ Grade 
+ herrturtur
+ 01/02/2022
+ lots of colour, but far from subtle
+it is a great colour box, but the saturation is very bold. I like it on kicks, bass, and dirt mics. But not on anything fragile. I cannot recommend it for busses and surely not the 2-bus. Plugins sounded a lot cleaner and gave more control here. Though the TS500 is fun and nice to have in the tool kit.
+ Grade 
+ ZMFG
+ 08/01/2018
+ Awesome!
+For the record, I had never soldered before I bought my first Sound Skulptor kit (CP5176). My TS500 is a year old now, and still running strong! I use it on nearly everything as anything from light EQ and coloring to full on tape overdrive on vocals. Can be used in post processing too, but I try to get the sound in the ballpark on the front end.
+ Grade 
+ Ralph
+ 05/31/2018
+ Fantastic!
+Very cool unit, as a 2bus master thing or to record some sources through it! Better than every software simulation!
+Write your review
+TS500 Tape Simulator for 500 series
+The TS500 is an analog processor that recreates the sonic imprint of vintage tape recorders. It provides the roundness, the punch, the compression and the saturation of magnetic tape. 
+Write your review
+ Quality
+ Title for your review*
+ Your review*
+ Your name*
+ Your email*
+* Required fields
+ I accept 
+ privacy policy
+ rules
+ Send 
+ or Cancel
+You might also need
+ Add to cart
+ search
+SK501 Single 500 Series Host
+The SK501 is a single slot, 500 series compatible case and power supply.
+ 3 Review(s) 
+ Price
+ $189.00
+ $189.00
+ VAT incl.
+ $189.00
+ VAT excl.
+ Add to cart
+ search
+XT500 500 Series extender
+The XT500 is an extension cable which lets you connect a 500 series module to your lunchbox while keeping it outside for easy setting or maintenance.
+ 0 Review(s) 
+ Price
+ $36.00
+ $36.00
+ VAT incl.
+ $36.00
+ VAT excl.
+ Add to cart
+ search
+TRIMTOOL Trimmer...
+This screwdriver has a recessed head at one end which prevents it from sliding off the trimmer potentiometer head you are adjusting. Very convenient when you are working inside your lunchbox.
+ 0 Review(s) 
+ Price
+ $4.00
+ $4.00
+ VAT incl.
+ $4.00
+ VAT excl.
+ Add to cart
+ search
+Lead-free solder spool 50g
+Lead-free solder spool, SN99.3 CU0.7, 0.5mm diameter, 50 grams 
+We've noticed that many of the assembly challenges reported by beginners are caused by inappropriate solder. This spool should eliminate those problems.
+ 0 Review(s) 
+ Price
+ $10.00
+ $10.00
+ VAT incl.
+ $10.00
+ VAT excl.
+The TS500 is an analog processor that recreates the sonic imprint of vintage tape recorders. It provides the roundness, the punch, the compression and the saturation of magnetic tape.
+ Contact Us
+ 
+ 
+ Address: 
+ soundskulptor
+65 impasse de la Rethourie
+32000 Auch
+France
+ Email: jpk@soundskulptor.com
+Quick links
+ Quick links
+ 
+ 
+ Terms and conditions of use
+ Shop help
+ Privacy Policy
+ Repair service
+ Contact
+ Contact us
+ Products
+ Top

@@ -1,0 +1,1 @@
+{"name": "continuity", "owner": {"name": "V Doan Audio"}, "plugins": [{"name": "continuity", "source": "./", "description": "Work state in STATE.md, evidence on demand, state recorded before stopping."}]}

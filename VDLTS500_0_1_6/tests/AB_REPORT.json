@@ -1,0 +1,147 @@
+{"_netlist": "TS500 golden r2 sha256 1331c01e", "_dsp": "0.1.2 vs 0.1.4, loudness-matched RMS, synthetic clips",
+
+ "drums_Lo_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.73,
+  "null_residual_dB": -27.5,
+  "peak_0.1.2": -15.3,
+  "peak_0.1.4": -15.4
+ },
+ "drums_Lo_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -2.08,
+  "null_residual_dB": -14.9,
+  "peak_0.1.2": -9.9,
+  "peak_0.1.4": -8.5
+ },
+ "drums_Lo_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.14,
+  "null_residual_dB": -13.7,
+  "peak_0.1.2": -9.7,
+  "peak_0.1.4": -8.3
+ },
+ "drums_Mid_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.6,
+  "null_residual_dB": -29.4,
+  "peak_0.1.2": -16.8,
+  "peak_0.1.4": -16.9
+ },
+ "drums_Mid_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -1.86,
+  "null_residual_dB": -16.2,
+  "peak_0.1.2": -9.9,
+  "peak_0.1.4": -8.8
+ },
+ "drums_Mid_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.26,
+  "null_residual_dB": -13.2,
+  "peak_0.1.2": -9.7,
+  "peak_0.1.4": -8.2
+ },
+ "bass_Lo_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.44,
+  "null_residual_dB": -37.3,
+  "peak_0.1.2": -20.2,
+  "peak_0.1.4": -20.4
+ },
+ "bass_Lo_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -2.52,
+  "null_residual_dB": -14.8,
+  "peak_0.1.2": -10.0,
+  "peak_0.1.4": -8.6
+ },
+ "bass_Lo_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.74,
+  "null_residual_dB": -12.5,
+  "peak_0.1.2": -10.0,
+  "peak_0.1.4": -8.0
+ },
+ "bass_Mid_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.37,
+  "null_residual_dB": -39.0,
+  "peak_0.1.2": -21.9,
+  "peak_0.1.4": -22.1
+ },
+ "bass_Mid_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -1.76,
+  "null_residual_dB": -17.5,
+  "peak_0.1.2": -10.2,
+  "peak_0.1.4": -10.0
+ },
+ "bass_Mid_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.68,
+  "null_residual_dB": -12.9,
+  "peak_0.1.2": -10.0,
+  "peak_0.1.4": -8.1
+ },
+ "vocal_Lo_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.29,
+  "null_residual_dB": -31.0,
+  "peak_0.1.2": -19.3,
+  "peak_0.1.4": -19.7
+ },
+ "vocal_Lo_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -1.49,
+  "null_residual_dB": -17.1,
+  "peak_0.1.2": -11.3,
+  "peak_0.1.4": -12.8
+ },
+ "vocal_Lo_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.28,
+  "null_residual_dB": -14.0,
+  "peak_0.1.2": -10.2,
+  "peak_0.1.4": -10.1
+ },
+ "vocal_Mid_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.24,
+  "null_residual_dB": -32.6,
+  "peak_0.1.2": -21.6,
+  "peak_0.1.4": -21.8
+ },
+ "vocal_Mid_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -0.79,
+  "null_residual_dB": -24.0,
+  "peak_0.1.2": -13.5,
+  "peak_0.1.4": -14.6
+ },
+ "vocal_Mid_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -1.82,
+  "null_residual_dB": -16.6,
+  "peak_0.1.2": -10.7,
+  "peak_0.1.4": -10.8
+ },
+ "mixbus_Lo_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.86,
+  "null_residual_dB": -26.2,
+  "peak_0.1.2": -13.8,
+  "peak_0.1.4": -14.7
+ },
+ "mixbus_Lo_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -2.39,
+  "null_residual_dB": -15.2,
+  "peak_0.1.2": -9.8,
+  "peak_0.1.4": -8.2
+ },
+ "mixbus_Lo_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.38,
+  "null_residual_dB": -13.3,
+  "peak_0.1.2": -9.7,
+  "peak_0.1.4": -8.1
+ },
+ "mixbus_Mid_15ips_EQbump_drive-green": {
+  "level_diff_dB_before_match": -0.7,
+  "null_residual_dB": -28.2,
+  "peak_0.1.2": -15.6,
+  "peak_0.1.4": -15.7
+ },
+ "mixbus_Mid_15ips_EQbump_drive-centre": {
+  "level_diff_dB_before_match": -2.04,
+  "null_residual_dB": -16.7,
+  "peak_0.1.2": -9.9,
+  "peak_0.1.4": -8.7
+ },
+ "mixbus_Mid_15ips_EQbump_drive-hot": {
+  "level_diff_dB_before_match": -2.63,
+  "null_residual_dB": -13.3,
+  "peak_0.1.2": -9.7,
+  "peak_0.1.4": -7.8
+ }
+}

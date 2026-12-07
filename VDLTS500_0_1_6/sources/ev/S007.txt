@@ -1,0 +1,5 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://groupdiy.com/threads/quad-sound-skulptor-tape-simulator.40941/
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at unknown)
+
+Thread is about a quad version of the Sound Skulptor Tape Simulator; it does not mention a TS500. Only technical content: BC139/BC140 transistors accidentally swapped; 50 Hz hum on channels 2 and 4 at high ground-level settings. No schematic, transformer data or measurements. => no TS500 data.

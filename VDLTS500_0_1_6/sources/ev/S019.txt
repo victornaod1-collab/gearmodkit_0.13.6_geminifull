@@ -1,0 +1,6 @@
+# source: https://groupdiy.com/threads/quad-sound-skulptor-tape-simulator.40941/
+# class: build-thread  fetched: 2026-12-07  plan: -
+# capture: tool=kit-fetch status=BLOCKED attempts=direct:403:0B browser-ua:403:0B wayback:0:0B body_sha=5f7d08bd7f159f97aaf55842ac8aae4b566cf5b2977a1fea69701f918d0ef13f
+# ---
+URL https://groupdiy.com/threads/quad-sound-skulptor-tape-simulator.40941/
+all attempts failed: direct:403:0B browser-ua:403:0B wayback:0:0B

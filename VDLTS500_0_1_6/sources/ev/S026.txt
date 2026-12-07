@@ -1,0 +1,165 @@
+# source: https://uk.rs-online.com/web/p/audio-transformers/6675950#browser
+# class: datasheet  fetched: 2026-12-07  plan: -
+# capture: tool=browser text_bytes=1687 shots=0 body_sha=be6e7295314e2466d6ebc983ba26a54bd70854d2e4ca8f33bdb02227b85b8070
+# quote: Primary DC Resistance
+# ---
+Title: Z3002E | OEP Through Hole Audio Transformer | RS
+URL: https://uk.rs-online.com/web/p/audio-transformers/6675950
+/
+Power Supplies & Transformers
+/
+Transformers
+/
+Audio Transformers
+ 
+OEP Through Hole Audio Transformer
+View this category
+Bulk discount available
+View bulk pricing options
+
+Subtotal (1 unit)*
+
+£34.55
+
+(exc. VAT)
+
+£41.46
+
+(inc. VAT)
+
+Add to Basket
+Units
+Select or type quantity
+Add to basket
+FREE delivery for orders over £60.00
+In Stock
+5 unit(s) ready to ship
+Need more? Click ‘Check delivery dates’ to find extra stock and lead times.
+Check delivery dates
+Bulk pricing options
+Units
+	
+Per unit
+
+1 - 49
+£34.55
+
+50 +
+£31.13
+
+*price indicative
+
+Add to a parts list
+RS Stock No.:
+667-5950
+Mfr. Part No.:
+Z3002E
+Brand:
+OEP
+Specifications
+Technical Reference
+Legislation and Compliance
+Product Details
+Find similar products by selecting one or more attributes.
+	Select all
+
+	
+
+Brand
+
+OEP
+
+	
+
+Product Type
+
+Audio Transformer
+
+	
+
+Primary DC Resistance
+
+2.1kΩ
+
+	
+
+Secondary DC Resistance
+
+2.2kΩ
+
+	
+
+Mount Type
+
+Through Hole
+
+	
+
+Minimum Operating Temperature
+
+-20°C
+
+	
+
+Maximum Operating Temperature
+
+70°C
+
+	
+
+Depth
+
+27mm
+
+	
+
+Standards/Approvals
+
+No
+
+	
+
+Width
+
+15mm
+
+	
+
+Length
+
+32mm
+
+	
+
+Maximum Operating Frequency
+
+20kHz
+
+	
+
+Construction
+
+Encapsulated
+
+	
+
+Turns Ratio
+
+1:1
+
+	
+
+Minimum Operating Frequency
+
+20Hz
+
+Find similar products
+Related links
+OEP Through Hole Audio Transformer
+OEP Through Hole Audio Transformer 2.4 kΩ, 600Ω
+OEP Through Hole Audio Transformer 100 mW
+OEP Through Hole Audio Transformer 10Ω
+OEP Through Hole Audio Transformer 577Ω
+OEP Through Hole Audio Transformer 10kΩ
+OEP Through Hole Audio Transformer 600Ω
+OEP Through Hole Audio Transformer 1.2kΩ

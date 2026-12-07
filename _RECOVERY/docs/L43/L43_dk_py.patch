@@ -1,0 +1,11 @@
+--- /mnt/user-data/uploads/gearmodkit_0.13.4_full/kit/tools/dk.py	2026-12-07 10:25:38.720529249 +1300
++++ kit/tools/dk.py	2026-12-07 10:42:05.738312268 +1300
+@@ -331,7 +331,7 @@
+                 vt = p['N'] * VT; e = math.exp(min(v[k] / vt, 200.0))
+                 ik = p['IS'] * (math.expm1(v[k] / vt) if v[k] / vt < 200.0 else e - 1.0) + g * v[k]; gk = p['IS'] * e / vt + g
+                 bv = p.get('BV', 0.0)
+-                if bv > 0.0:
++                if bv > 0.0 and v[k] < 0.0:
+                     ibv = p.get('IBV', 1e-3); vb = (p.get('NBV') or p['N']) * VT
+                     er = math.exp(min(-(v[k] + bv) / vb, 200.0))
+                     er0 = math.exp(max(-bv / vb, -200.0))

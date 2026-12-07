@@ -1,0 +1,5 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/forum/index.php?topic=83.0
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-12-06 11:18 UTC) JPK reference table, same page as S003
+
+JPK reference table (bench class): see S003 tables. TAPE SAT left/center/right at 1 kHz 0.4 VAC: 9.2 / 7.4 / 7.1 VAC => SAT Hi/Lo ratio left vs right = 20log10(9.2/7.1) = +2.25 dB; center vs right +0.36 dB. Both pots 10, BIAS right. No THD/DCR on page. HD1, TP2 TP3 not given as values here.

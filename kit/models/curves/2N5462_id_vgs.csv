@@ -1,0 +1,8 @@
+# 2N5462 PJF Transfer Characteristics at VDS=-15V, TA=25C from Onsemi 2n5460-d.pdf Fig. 3 (VGS(off)=5.0V)
+vgs_v,vds_v,id_a
+0.0,-15.0,-10.4e-3
+1.0,-15.0,-7.2e-3
+2.0,-15.0,-4.5e-3
+3.0,-15.0,-2.4e-3
+4.0,-15.0,-1.0e-3
+5.0,-15.0,-0.25e-3

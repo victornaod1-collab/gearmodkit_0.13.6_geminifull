@@ -1,0 +1,70 @@
+# cmd (cwd VDLTS500_0_1_6/, 07/12 L40, kit 0.13.5+L36/L38b; LOCKED netlist TS500 r3 HD1 Foster 278d31f2): same as audit4b_TS500_mode1_r3.txt but --vfs-out 51.9 (V/FS ngõ ra = 20log10(51.9)=34.30 dB ⇒ gain B/A ≈ 0)
+## level -20 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 51.9
+Oracle config: board MAIN | --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 | --load - | --close - | core on | product controls {"mode":1}
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ -20 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_sg9fmmrw/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_sg9fmmrw/product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -0.007 dB (đã bù)
+Gain tuyệt đối B/A -0.007 dB  BỎ QUA
+Null (B-A re A rms)            -36.1 dB  PASS (ngưỡng -60; lệch pha +0.90° < 5° = BỎ QUA, dư sau bù gain+pha -65.3 dB)
+Tỉ số phức B/A @1000 Hz -0.006 dB, pha +0.90°  pha BỎ QUA (< 5°); null sau bù gain+pha -65.3 dB
+=> BỎ QUA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_sg9fmmrw/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_sg9fmmrw/product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -66.1 /   -86.6 dBc  (bỏ qua < -60.0)  BỎ QUA
+H3    -88.7 /  -101.2 dBc  (bỏ qua < -67.0)  BỎ QUA
+H4   -123.0 /   -98.1 dBc  (bỏ qua < -72.0)  BỎ QUA
+H5   -128.7 /  -113.0 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6   -156.3 /  -112.2 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7   -169.8 /  -123.7 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -167.8 /  -136.8 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -170.1 /  -132.7 dBc  (bỏ qua < -86.1)  BỎ QUA
+=> BỎ QUA
+## level -10 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 51.9
+Oracle config: board MAIN | --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 | --load - | --close - | core on | product controls {"mode":1}
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ -10 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_bhzkmc4u/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_bhzkmc4u/product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A +0.001 dB (đã bù)
+Gain tuyệt đối B/A +0.001 dB  BỎ QUA
+Null (B-A re A rms)            -36.1 dB  FAIL (ngưỡng -60)
+Tỉ số phức B/A @1000 Hz +0.002 dB, pha +0.90°  pha BỎ QUA (< 5°); null sau bù gain+pha -57.0 dB
+=> SỬA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_bhzkmc4u/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_bhzkmc4u/product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -56.9 /   -95.1 dBc  (bỏ qua < -60.0)  SỬA
+H3    -73.2 /   -89.6 dBc  (bỏ qua < -67.0)  BỎ QUA
+H4    -90.9 /  -100.1 dBc  (bỏ qua < -72.0)  BỎ QUA
+H5    -95.1 /  -107.4 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6   -142.1 /  -111.0 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7   -116.2 /  -117.1 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -136.6 /  -116.1 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -136.0 /  -124.6 dBc  (bỏ qua < -86.1)  BỎ QUA
+Chẵn/lẻ trội đổi chiều  SỬA
+=> SỬA
+FAIL audit-4b: 4b product differs from 4a Oracle above the ear thresholds (verdict SỬA)
+## level 0 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 51.9
+Oracle config: board MAIN | --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 | --load - | --close - | core on | product controls {"mode":1}
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ 0 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_i_iys0zn/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_i_iys0zn/product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -0.002 dB (đã bù)
+Gain tuyệt đối B/A -0.002 dB  BỎ QUA
+Null (B-A re A rms)            -36.1 dB  FAIL (ngưỡng -60)
+Tỉ số phức B/A @1000 Hz -0.001 dB, pha +0.90°  pha BỎ QUA (< 5°); null sau bù gain+pha -55.7 dB
+=> SỬA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_i_iys0zn/oracle_4a_0.wav | B /mnt/user-data/uploads/gearmodkit_0.13.4_full/VDLTS500_0_1_6/gmk_4b_i_iys0zn/product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -53.7 /   -65.4 dBc  (bỏ qua < -60.0)  SỬA
+H3    -81.6 /   -65.5 dBc  (bỏ qua < -67.0)  SỬA
+H4    -70.2 /   -83.3 dBc  (bỏ qua < -72.0)  lệch dấu  SỬA
+H5    -80.0 /  -102.6 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6    -86.7 /  -106.2 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7    -89.4 /  -116.1 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -104.2 /  -114.8 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -100.2 /  -118.2 dBc  (bỏ qua < -86.1)  BỎ QUA
+=> SỬA
+FAIL audit-4b: 4b product differs from 4a Oracle above the ear thresholds (verdict SỬA)

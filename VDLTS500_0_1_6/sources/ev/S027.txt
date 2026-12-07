@@ -1,0 +1,30 @@
+# source: https://groupdiy.com/threads/quad-sound-skulptor-tape-simulator.40941/#browser
+# class: build-thread  fetched: 2026-12-07  plan: P28D5
+# capture: tool=browser text_bytes=1417 shots=0 body_sha=dd730e9e53ff5b504fb2b85694e80d89fed836f5c345f259cb8f809aba05f06b
+# quote: I finally finished my quad version of Sound Skulptors Tape Simulator
+# ---
+Title: Quad Sound Skulptor Tape Simulator | GroupDIY Audio Forum
+URL: https://groupdiy.com/threads/quad-sound-skulptor-tape-simulator.40941/
+Hank Dussen
+Well-known member
+Sep 13, 2010
+#1
+I finally finished my quad version of Sound Skulptors Tape Simulator:
+
+I had some problems when powering up because I switched the BC139 and BC140 transistors. Aside from that, no problems.
+It’s nice to, now and then, build a kit and not having to search for all the parts.
+Everything works as it should but there's one weird thing:
+When turning the ground level way up there’s a 50Hz hum. I guess this is normal but what’s weird is that this hum is perfectly out of phase on channel 2 and 4.
+Thus when panning 2 channels (1 and 2 or 3 and 4) center the hum is cancelled out.
+Anyone any thoughts on this?
+
+About the sound: like some have mentioned before the effect is somewhat subtle, especially with the input before 5, but then again so is a going trough a good taperecorder.
+When pushing the input further you get a nice fat sound. A subtle combination of saturation, compression and EQ.
+I don’t have a lot of experience with tape but this machine seems to do what others say tape does. It reminds me a bit of the tape control on the Crane Song Hedd.
+A friend of mine has the Neve Portico, I’ll try to compare the two some day.
+
+I know some of you want some soundclips. I’ll post some files one of these days.
+
+Pieter
+ 
+Reply

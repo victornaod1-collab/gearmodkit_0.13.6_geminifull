@@ -1,0 +1,5 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://uk.rs-online.com/web/p/audio-transformers/6675950
+# tool: WebFetch, condensed answer; the tool returned a stored copy (distributor page)
+
+Part Z3002E (RS 667-5950), manufacturer OEP, through-hole encapsulated audio transformer. Turns ratio 1:1. Primary DCR 2.1 kohm, secondary DCR 2.2 kohm. Impedance not listed. 20 Hz-20 kHz. 32x15x27 mm. Use in TS500 (T1) is inferred, not stated on this page.

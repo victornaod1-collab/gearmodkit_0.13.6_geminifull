@@ -1,0 +1,11 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: project_search: TS500 HD1 TP2 TP3 T1 OEP Z3002 DCR
+# tool: WebFetch, condensed answer; the tool returned a stored copy (Project 'GMK development', 6 PDFs TS500_tape_schematics/)
+
+project_search returned the six TS500 PDFs. Facts read from the hits:
+- partslist-04: 'HD1 1 Simulation coil'; 'T1 Ratio 1:1 Line input transformer'; 'T2 Ratio 1:2 Line output transformer'; D3 D4 D5 D8 D9 1N914; D6 D7 1N4004; D1 D2 Z2V4; Q1 2N6488; U1.. OPA2134; U6-U8 DG412; U13 LM1086. No manufacturer or DCR for T1/T2.
+- layout-04: R1 6k2, R41 33R, R42 39R, R43 1k 1W, TP1..TP7, HD1, T1, T2.
+- schematic-04 page 3: 'clip: TP2=6.5VAC'.
+- setup guide: step 5, 1 kHz ~1 VAC in, DRIVE until 6.5 VAC between 0V and TP2 = 3 dB below clipping.
+- Meter board part list: LED D1-D8 green, D9-D12 yellow, red LEDs: 'High efficiency' generic, no part number. No LED part for the main board.
+- user manual: description of the chain; no V/FS.

@@ -1,0 +1,9 @@
+# BAT54 Forward Current vs Forward Voltage at 25C from Onsemi bat54-d.pdf Fig. 1
+v_v,i_a
+0.12,1e-6
+0.18,1e-5
+0.24,1e-4
+0.30,1e-3
+0.38,1e-2
+0.52,1e-1
+0.62,2e-1

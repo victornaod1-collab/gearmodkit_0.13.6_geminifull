@@ -1,0 +1,7 @@
+# 2N4416 NJF Transfer Characteristics at VDS=10V, TA=25C from Vishay 2N4416 p.4 (VGS(off)=-3V)
+vgs_v,vds_v,id_a
+0.0,10.0,10.0e-3
+-0.6,10.0,7.2e-3
+-1.2,10.0,4.7e-3
+-1.8,10.0,2.6e-3
+-2.4,10.0,0.8e-3

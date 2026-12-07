@@ -1,0 +1,6 @@
+# 2N5089 NPN VBE(on) & hFE at VCE=5V, TA=25C from Onsemi 2n5088-d.pdf p.4
+vbe_v,vce_v,ic_a,ib_a
+0.55,5.0,1e-4,1.83e-7
+0.63,5.0,1e-3,1.67e-6
+0.705,5.0,1e-2,1.77e-5
+0.76,5.0,4e-2,9.5e-5

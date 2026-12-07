@@ -1,0 +1,17 @@
+{
+  "inputs_sha256": {
+    "DOCDERR_VCA_DEV_0_1_7.zip": "ea182ad5321b24d3215136a206c75569211a8fe8ce1b8dab79fd489f9e92c890",
+    "DOCDERR_VCA_DEV_0_1_0.zip": "6cf83c05ec168ddfc655ffce255db1a9bad91d1d0af483ee9543b49cef9ba232",
+    "VDL_DSP_BASE_1_2_0.zip": "aaef934d425ed9280c4d891182a7fae9ee510eba956081649f5ad787ad48c507",
+    "VDL_COMP_Stimulus.zip": "3a30ce27bf6e4ebdc721557185c660ed09c171a749bd4b9a2569df3d373148fa",
+    "VDL_COMP_Kit_C1_0_1_TEAM_R13.zip": "6eb9fa02863b7d465a71856308b908309497689d3868a614b5e04fd728abcf59"
+  },
+  "runtime_transport": "DocDerr Transport.h unchanged (halfband A chain at 2x; inherited unused constants also describe SAT 4x)",
+  "shared_tools": "COMP tones/C3 predict/compare/alias retained; SAT-only branches and files removed. Measurement estimators/gates unchanged.",
+  "host_contract": "Shared Engine -> Block -> CompRuntime for plugin and tools, optional external SC extension; parameter guards added.",
+  "new": "CompRuntime, demo model, model params/adapter/JUCE wrapper, focused runtime tests, generator",
+  "reference": "DocDerr source projects/archives removed from distribution; prior input hashes retained as provenance.",
+  "evidence_update": "1.0.3: reader contract for Stimulus 1.0.3 (C3L/C3S) + 2-line dry path in diagnostics; run.py check and synthetic C3L/C3S predict executed; JUCE/Windows/DAW NOT RUN.",
+  "version": "1.0.3",
+  "instructions_update": "Merged agent/research guidance into start_here.md, removed AGENTS.md, updated generator/README; DSP and measurement code unchanged."
+}

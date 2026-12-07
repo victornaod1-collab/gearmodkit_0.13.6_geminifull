@@ -1,0 +1,9 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://www.soundskulptor.com/forum/index.php?topic=134.0
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at 2026-12-06 11:18 UTC)
+
+Thread: level mismatch between two TS500 units. No T1/T2 transformer details, DCR values, THD or parts list (DCR: none).
+- HD1 tape sim coil: JPK 2021-06-08 reply 7: check HD1 direction, side marked P towards the bottom.
+- Christoph 2021-06-09: it's the coil (swapping coils moved the fault). 2021-06-14: first spare coil +1 dB bass, second matched; suspects coil quality.
+- JPK checked U2b, R19-R24, C19-C22: fine after reflow.
+- JPK 2021-06-05: test-point values may change 10% unit to unit (input pot precision).

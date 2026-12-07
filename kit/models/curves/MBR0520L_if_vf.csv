@@ -1,0 +1,8 @@
+# MBR0520L Forward Current vs Forward Voltage at 25C from Onsemi mbr0520l-d.pdf Fig. 1
+v_v,i_a
+0.090,1e-4
+0.150,1e-3
+0.210,1e-2
+0.278,1e-1
+0.345,5e-1
+0.395,1.0

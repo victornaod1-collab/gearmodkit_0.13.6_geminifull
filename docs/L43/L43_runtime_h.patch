@@ -1,0 +1,11 @@
+--- /mnt/user-data/uploads/gearmodkit_0.13.4_full/kit/templates/gmk_dk_runtime.h	2026-12-07 10:25:39.744529203 +1300
++++ kit/templates/gmk_dk_runtime.h	2026-12-07 10:45:42.160094512 +1300
+@@ -275,7 +275,7 @@
+             if (d.kind == 0) {
+                 double vt = p[1] * VT, e = std::exp(std::min(vv[k] / vt, 200.0));
+                 double ik = p[0] * (e - 1.0) + g * vv[k], gk = p[0] * e / vt + g;
+-                if (p[3] > 0.0) {
++                if (p[3] > 0.0 && vv[k] < 0.0) {   // breakdown is a reverse-only current (L43: no forward leak, same as dk.py)
+                     double ibv = p[4] > 0.0 ? p[4] : 1e-3, vb = (p[5] > 0.0 ? p[5] : p[1]) * VT;   // NBV (absent = N)
+                     double er = std::exp(std::min(-(vv[k] + p[3]) / vb, 200.0));
+                     double er0 = std::exp(std::max(-p[3] / vb, -200.0));

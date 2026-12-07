@@ -1,0 +1,5 @@
+# evidence re-opened 2026-12-07 (original sources/ev/ lost in the 07/12 rollback; not byte-identical to the 06/12 file)
+# source: https://groupdiy.com/threads/sound-skulptor-pres-compressors-tape-simulator-professionnal-audio-kits.33492/page-23
+# tool: WebFetch, condensed answer; the tool returned a stored copy (retrieved_at unknown)
+
+Page 23 has no TS500 content (tape simulator only in the thread title). Posts cover 500PRE and MP566 power draw and host compatibility, DI503J distortion/trim, LA502 bass loss, MU524. None mention TS500 parts, transformers, measurements or build notes. => not TS500.

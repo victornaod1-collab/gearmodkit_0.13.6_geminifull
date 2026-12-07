@@ -1,0 +1,126 @@
+﻿board,status,refs,refs_as_printed,value_effective,value_as_printed,qty,description,marking_as_printed,source,notes
+MAIN,fitted,R50 R51,"R50, R51",1R,1R,2,"Resistor 1%, 1/4W",BRN-BLK-BLK-SLV-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R41,R41,33R,33R,1,"Resistor 1%, 1/4W",ORG-ORG-BLK-GLD-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R42,R42,39R,39R,1,"Resistor 1%, 1/4W",ORG-WHT-BLK-GLD-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R14 R15 R16 R17 R18,"R14, R15, R16, R17, R18",620R,620R,5,"Resistor 1%, 1/4W",BLU-RED-BLK-BLK-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R7 R37,"R7, R37",1K,1K,2,"Resistor 1%, 1/4W",BRN-BLK-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R43,R43,1K,1K,1,"Resistor 1%, 1W",BRN-BLK-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R28 R31,"R28, R31",1K2,1K2,2,"Resistor 1%, 1/4W",BRN-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R3 R4,"R3, R4, R55, R57",3K0,2K2,2,"Resistor 1%, 1/4W",RED-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,"TRIM V1: donor 2K2, new 3K0. Marking column is donor printing; new value 3K0 = ORG-BLK-BLK-BRN-BRN."
+MAIN,fitted,R55 R57,"R3, R4, R55, R57",2K2,2K2,2,"Resistor 1%, 1/4W",RED-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R12 R33 R34,"R12, R19, R33, R34",3K3,3K3,3,"Resistor 1%, 1/4W",ORG-ORG-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R19,"R12, R19, R33, R34",8K25,3K3,1,"Resistor 1%, 1/4W",ORG-ORG-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,"SATURATION V3/V4: U2b replay, in series with P3B; R19 = R65 + R66 (8K22) for tracking. Marking column is donor printing; new value 8K25 = GRY-RED-GRN-BRN-BRN."
+MAIN,fitted,R2,R2,3K9,3K9,1,"Resistor 1%, 1/4W",ORG-WHI-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R44,R44,4K7,4K7,1,"Resistor 1%, 1/4W",YEL-VIO-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R6 R8 R35 R36 R39 R40,"R6, R8, R35, R36, R39, R40",5K6,5K6,6,"Resistor 1%, 1/4W",GRN-BLU-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,"R2 BLEND V2: R35 is donor 5K6 again (BLEND V1 33K superseded); one leg lifted, RV1 in series."
+MAIN,fitted,R1,R1,6K2,6K2,1,"Resistor 1%, 1/4W",BLU-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R24,R24,8K2,8K2,1,"Resistor 1%, 1/4W",GRY-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R9 R10 R13 R23 R25 R29 R32,"R9, R10, R13, R23, R25, R26, R29, R32, R60",10K,10K,7,"Resistor 1%, 1/4W",BRN-BLK-BLK-RED-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R26,"R9, R10, R13, R23, R25, R26, R29, R32, R60",18K,10K,1,"Resistor 1%, 1/4W",BRN-BLK-BLK-RED-BRN,ts500-partslist-04.pdf p.1,HEADBUMP V1: weakens dip network A.
+MAIN,fitted,R60,"R9, R10, R13, R23, R25, R26, R29, R32, R60",4K22,10K,1,"Resistor 1%, 1/4W",BRN-BLK-BLK-RED-BRN,ts500-partslist-04.pdf p.1,"R2 TRIM V2: U1b feedback. R60/R2 = +0.69 dB cancels the U1a centre loss: DRIVE_OUT at TRIM centre = donor BYPASS level (+0.02 dB), TRIM -12.3 / +12.4 dB. No longer in series with P3A (SAT V3 superseded). Marking column is donor printing; new value 4K22 = YEL-RED-RED-BRN-BRN."
+MAIN,fitted,R22 R59,"R22, R59",15K,15K,2,"Resistor 1%, 1/4W",BRN-GRN-BLK-RED-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R21,R21,22K,22K,1,"Resistor 1%, 1/4W",RED-RED-BLK-RED-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R38 R52 R53 R56 R58,"R38, R52, R53, R56, R58",47K,47K,5,"Resistor 1%, 1/4W",YEL-VIO-BLK-RED-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R45 R47,"R45, R47",82K,82K,2,"Resistor 1%, 1/4W",GRY-RED-BLK-RED-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R5 R11 R46 R48,"R5, R11, R46, R48",100K,100K,4,"Resistor 1%, 1/4W",BRN-BLK-BLK-ORG-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R20,R20,180K,180K,1,"Resistor 1%, 1/4W",BRN-GRY-BLK-ORG-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R54,R54,220k,220k,1,"Resistor 1%, 1/4W",RED-RED-BLK-ORG-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R49,R49,330K,330K,1,"Resistor 1%, 1/4W",ORG-ORG-BLK-ORG-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,R27 R30,"R27, R30",470K,470K,2,"Resistor 1%, 1/4W",YEL-VIO-BLK-ORG-BRN,ts500-partslist-04.pdf p.1,
+MAIN,fitted,RN1 RN2,"RN1, RN2",9 x 10M,9 x 10M,2,Resistor network 10 pins,,ts500-partslist-04.pdf p.1,Nine internal 10M resistors per package; five (RN1) and seven (RN2) branches visible in schematic.
+MAIN,fitted,C54 C64 C65,"C54, C64, C65",47pF,47pF,3,Capacitor Ceramic (R 5mm),470,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C5 C40,"C5, C40",220pF,220pF,2,Capacitor Ceramic,221,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C1 C2,"C1, C2",470pF,470pF,2,Capacitor Ceramic,471,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C9 C10 C11 C12 C13 C14 C15 C16 C17 C18 C42 C43 C44 C45 C46 C47 C48 C49 C50 C51 C52 C53 C56 C57 C58 C59 C62 C63,"C9, C10, C11, C12, C13, C14, C15, C16, C17, C18, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C53, C56, C57, C58, C59, C62, C63",100nF,100nF,28,Capacitor Ceramic,104,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C55,C55,1uF,1uF,1,Capacitor Ceramic,105,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C35,C35,1nF,1nF,1,Capacitor Film,1000,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C22 C37,"C22, C36, C37",2.2nF,2.2nF,2,Capacitor Film,2200,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C36,"C22, C36, C37",1nF,2.2nF,1,Capacitor Film,2200,ts500-partslist-04.pdf p.1,HEADBUMP V1: 15 ips HF -3 dB to ~23 kHz. Footprint as donor.
+MAIN,fitted,C21 C38,"C21, C38",4.7nF,4.7nF,2,Capacitor Film,4700,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C27,C27,6.8nF,6.8nF,1,Capacitor Film,6800,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C4 C20 C28 C39,"C4, C20, C28, C39",10nF,10nF,4,Capacitor Film,0.01,ts500-partslist-04.pdf p.1,
+MAIN,fitted,C26 C33,"C26, C33",15nF,15nF,2,Capacitor Film,0.015,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C19 C34,"C19, C34",22nF,22nF,2,Capacitor Film,0.022,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C24,"C24, C32",33nF,33nF,1,Capacitor Film,0.033,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C32,"C24, C32",12nF,33nF,1,Capacitor Film,0.033,ts500-partslist-04.pdf p.2,"HEADBUMP V1: 30 ips bump to ~114 Hz, lower Q. Footprint as donor."
+MAIN,fitted,C25,C25,47nF,47nF,1,Capacitor Film,0.047,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C23,"C23, C30",68nF,68nF,1,Capacitor Film,0.068,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C30,"C23, C30",180nF,68nF,1,Capacitor Film,0.068,ts500-partslist-04.pdf p.2,HEADBUMP V1: restores 15 ips bump (C29+C30). Check film body fits donor footprint.
+MAIN,fitted,C31,C31,100nF,100nF,1,Capacitor Film,0.1,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C29,C29,150nF,150nF,1,Capacitor Film,u15,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C6,C6,470nF,470nF,1,Capacitor Film,u47,ts500-partslist-04.pdf p.2,
+MAIN,fitted,C3 C7 C41,"C3, C7, C41",BP10uF,BP10uF,3,"Capacitor Electro, Bipolar",,ts500-partslist-04.pdf p.2,16 V called out on schematic.
+MAIN,fitted,C8,C8,BP100uF,BP100uF,1,"Capacitor Electro, Bipolar",,ts500-partslist-04.pdf p.2,16 V called out on schematic.
+MAIN,fitted,C60 C61,"C60, C61",330uF-25V,330uF-25V,2,"Capacitor Electro Low ESR, 105°",,ts500-partslist-04.pdf p.2,
+MAIN,fitted,HD1,HD1,,,1,Simulation coil,,ts500-partslist-04.pdf p.2,"No electrical value or part number in supplied docs. Photo (assembly guide p.4): EI-14 size miniature audio transformer used as a coil [I]. Model placeholder HD1-P1 (spice/models.inc, spice/hd1_placeholder.py): inverse of the U2b replay EQ at the published donor level TP3/TP2 = 2.7/6.0 VAC @ 1 kHz: DCR 1.04 ohm, Ls 7.3 mH @ 20 Hz / 3.3 mH @ 1 kHz, core-loss 127 ohm in parallel. NOT measured. LCR check values are listed by hd1_placeholder.py."
+MAIN,fitted,T1,T1,Ratio 1:1,Ratio 1:1,1,Line input transformer,,ts500-partslist-04.pdf p.2,Vendor part number and winding electrical data absent in supplied docs.
+MAIN,fitted,T2,T2,Ratio 1:2,Ratio 1:2,1,Line output transformer,,ts500-partslist-04.pdf p.2,Vendor part number and winding electrical data absent in supplied docs.
+MAIN,fitted,D3 D4 D5 D8 D9,"D3, D4, D5, D8, D9",1N914,1N914,5,Signal diode,914 or 4148,ts500-partslist-04.pdf p.2,
+MAIN,fitted,D6 D7,"D6, D7",1N4004,1N4004,2,Rectifier diode,1N4004,ts500-partslist-04.pdf p.2,
+MAIN,fitted,D1 D2,"D1, D2",Z2V4,Z2V4,2,Diode zener 2.4V,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,Q1,Q1,2N6488,2N6488,1,NPN Power transistor,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,U1 U2 U3 U4 U5 U9 U10 U11 U12 U14,"U1, U2, U3, U4, U5, U9, U10, U11, U12, U14",OPA2134,OPA2134,10,Dual Op-Amp,OPA134,ts500-partslist-04.pdf p.2,"Part is OPA2134 per Value and layout. Marking column literally says OPA134. R2: U2 pin 3 bent out of the socket (wired to U12 pin 7); U12 pin 5 and pin 6 bent out (pin 5 to PREEMP_IN, pin 6 to R65/R66)."
+MAIN,fitted,U6 U7 U8,"U6, U7, U8",DG412,DG412,3,Quad analog switch,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,U13,U13,LM1086,LM1086,1,Positive voltage regulator,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,SW1 SW2 SW3 SW4,"SW1, SW2, SW3, SW4",DPDT,DPDT,4,Min toggle switch on/off/on,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,CN1,CN1,4 pins,4 pins,1,SIL 2.54 socket 1x4 pins,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,,8 pins,8 pins,10,IC socket,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,,16 pins,16 pins,3,IC socket,,ts500-partslist-04.pdf p.2,
+MAIN,fitted,TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP_VPLUS TP_0V TP_VMINUS,TP1…TP10,,,10,Test pin,,ts500-partslist-04.pdf p.2,"Assembly guide p.3 and Layout p.1 call last three headers V+, 0V, V-."
+MAIN,fitted,P1,P1,10KA,10KA,1,Potentiometer,10K LINA,ts500-partslist-04.pdf p.2,
+MAIN,fitted,P2,P2,10KA,10KB,1,Potentiometer,10K LOGB,ts500-partslist-04.pdf p.2,"BLEND V2: BLEND control. 10K linear (same part as P1) replaces 10K LOG (marking column is donor printing). Order as LINEAR taper by spec, not by letter: TS500 list uses A=lin, Alpha convention uses A=log. HI = wet (via C41), W = D (TP6 side), LO lifted from 0V and wired to TP1 (DRIVE_OUT, after TRIM)."
+MAIN,kit_hardware,,,,,1,TO220 Heatsink,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Main PCB,,,1,PCB,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,knob,,,2,Knob,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,,,,1,TS500 front panel,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,,,,1,Side plate,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Front pannel assembly,M3x6,M3x6,2,Black screw countersunk,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Cover assembly,M3x6,M3x6,4,Screw countersunk,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,"Heatsink, meter PCB assembly",M3x6,M3x6,3,Screw pan head,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Meter PCB assembly,M3x10,M3x10,2,Screw pan head,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Meter PCB assembly,M3,M3,4,Metal washer,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,PCB assembly,M3,M3,4,Lock washer,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Heatsink assembly,M3,M3,1,Self locking nut,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Meter PCB assembly,M3x20,M3x20,2,Spacer fem/fem,,ts500-partslist-04.pdf p.2,
+MAIN,kit_hardware,,Main PCB assembly,M3x25,M3x25,4,Spacer male/fem,,ts500-partslist-04.pdf p.2,
+METER,fitted,R1 R2,"R1, R2",22R,22R,2,"Resistor 1%, 1/4W",RED-RED-BLK-GLD-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R3,R3,47R,47R,1,"Resistor 1%, 1/4W",YEL-VIO-BLK-GLD-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R5,R5,82R,82R,1,"Resistor 1%, 1/4W",GRY-RED-BLK-GLD-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R4 R7,"R4, R7",100R,100R,2,"Resistor 1%, 1/4W",BRN-BLK-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R6 R8,"R6, R8",120R,120R,2,"Resistor 1%, 1/4W",BRN-RED-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R9,R9,180R,180R,1,"Resistor 1%, 1/4W",BRN-GRY-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R10,R10,220R,220R,1,"Resistor 1%, 1/4W",RED-RED-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R11,R11,270R,270R,1,"Resistor 1%, 1/4W",RED-VIO-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R12 R18 R19,"R12, R18, R19",330R,330R,3,"Resistor 1%, 1/4W",ORG-ORG-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R13,R13,680R,680R,1,"Resistor 1%, 1/4W",BLU-GRY-BLK-BLK-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R14,R14,1K,1K,1,"Resistor 1%, 1/4W",BRN-BLK-BLK-BRN-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R15,R15,1K2,1K2,1,"Resistor 1%, 1/4W",BRN-RED-BLK-BRN-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R16,R16,2k7,2k7,1,"Resistor 1%, 1/4W",RED-VIO-BLK-BRN-BRN,ts500-partslist-04.pdf p.3,
+METER,fitted,R17,R17,18k,18k,1,"Resistor 1%, 1/4W",BRN-GRY-BLK-RED-BRN,ts500-partslist-04.pdf p.3,
+METER,source_NC,R20,R20,NC,NC,0,Not connected,,ts500-partslist-04.pdf p.3,
+METER,fitted,P1,P1,22k,22k,1,Trimmer pot,,ts500-partslist-04.pdf p.3,Schematic p.4 and Layout p.2 show 20K. Parts List p.3 shows 22k.
+METER,fitted,C3,C3,100n-100V,100n-100V,1,Capacitor Ceramic,104,ts500-partslist-04.pdf p.3,
+METER,fitted,C1 C2,"C1, C2",33u-35V,33u-35V,2,"Capacitor Electro Low ESR, 105°",,ts500-partslist-04.pdf p.3,
+METER,source_NC,C4,C4,NC,NC,0,Not connected,,ts500-partslist-04.pdf p.3,
+METER,fitted,D1 D2 D3 D4 D5 D6 D7 D8,D1…D8,Green,Green,8,High efficiency green LED,,ts500-partslist-04.pdf p.3,Schematic p.4 and Assembly guide p.6 confirm colors. Layout p.2 color illustration differs.
+METER,fitted,D9 D10 D11 D12,D9…D12,Yellow,Yellow,4,High efficiency yellow LED,,ts500-partslist-04.pdf p.3,Schematic p.4 and Assembly guide p.6 confirm colors. Layout p.2 color illustration differs.
+METER,fitted,D13 D14 D15 D16,"D13, D16",Red,Red,4,High efficiency red LED,,ts500-partslist-04.pdf p.3,"Printed refs are D13, D16, qty 4. Schematic p.4 and Assembly guide p.6 confirm D13 through D16."
+METER,source_NC,D17 D18,"D17, D18",NC,NC,0,Not connected,,ts500-partslist-04.pdf p.3,
+METER,fitted,U1 U2 U3 U4,"U1, U2, U3, U4",LM339N,LM339N,4,Quad comparator,,ts500-partslist-04.pdf p.3,
+METER,fitted,U5 U6,"U5, U6",LM317LZ,LM317LZ,2,Positive voltage regulator,,ts500-partslist-04.pdf p.3,
+METER,fitted,CN1,,4 pins,4 pins,1,SIL 2.54 header 18mm,,ts500-partslist-04.pdf p.3,CN1 ref from Layout p.2.
+METER,kit_hardware,,PCB,,,1,PCB,,ts500-partslist-04.pdf p.3,
+MAIN,fitted,P3,,2x20K LIN,,1,"Dual linear potentiometer, matched tracks",,SATURATION V4,"P3A between R66 and U12 pin 7 (U12b pre-gain, after TRIM, before clamp); P3B in series with R19 (U2b replay). Each wiper strapped to unused end, track R rises MIN to MAX. New panel hole (fit NOT VERIFIED). Order code TBD."
+MAIN,fitted,R65,,3K9,,1,"Resistor 1%, 1/4W",,SATURATION V4,U12 pin 6 (lifted) to 0V (the vacated pin 5 socket contact is 0V). 3K9 = ORG-WHT-BLK-BRN-BRN. Off-board.
+MAIN,fitted,R66,,4K32,,1,"Resistor 1%, 1/4W",,SATURATION V4,U12 pin 6 (lifted) to P3A. R65 + R66 = 8K22 = R19 for tracking. 4K32 = YEL-ORG-RED-BRN-BRN. Off-board.
+MAIN,fitted,RV1,,10K,,1,"Trimmer, multi-turn (25 turn)",,BLEND V2,"In series with R35 (lifted leg) to U11 pin 2 node. Nominal setting 1K5 (R35 + RV1 = 7K1) for HD1-P1. Calibrate on the bench: 1 kHz, 0 dBu, SAT MIN, SW1 HI, TP6 equal at Blend 0 % and 100 %. Range 5K6 to 15K6 covers a donor TP3/TP2 of 0.36 to 0.99 (published 0.45)."
+MAIN,fitted,,,wire,,6,Hookup wire,,R2,"(1) PREEMP_IN (R6 top / U2 socket contact 3) to U12 pin 5. (2) U12 pin 7 to U2 pin 3. (3,4) P3A to R66 and to U12 pin 7. (5) TP1 to P2 LO pin (lifted from 0V). (6) TP1 to the vacated R1/R2 pad (BYPASS trace to SW2b LO); R1 and R2 legs lifted from that pad and soldered together. P3B wiring as SATURATION V3."
+MAIN,fitted,SW5,,DPDT,,1,Min toggle switch on/off/on,,SILK C V1,"Same part as SW1-SW4. HI = Red, MID = Off, LO = Blue. New panel hole (fit NOT VERIFIED)."
+MAIN,fitted,P4,,2x100K LOG,,1,"Dual potentiometer, log (audio) taper, matched tracks",,SILK C V1,"Texture. Order as LOG/AUDIO taper by spec, not by letter. Each gang as rheostat, wiper strapped to unused end; resistance 0 at Texture max. P4A: OUTPUT_FB_SUM to SW5a C; P4B: OUTPUT_FB_SUM to SW5b C. New panel hole (fit NOT VERIFIED). Order code TBD."
+MAIN,fitted,R61,,15K,,1,"Resistor 1%, 1/4W",,SILK C V1,Red mid shunt. 15K = BRN-GRN-BLK-RED-BRN. Off-board (pot/switch lugs or small board).
+MAIN,fitted,R62,,10K,,1,"Resistor 1%, 1/4W",,SILK C V1,Red HF branch. 10K = BRN-BLK-BLK-RED-BRN. Off-board.
+MAIN,fitted,R63 R64,,13K,,2,"Resistor 1%, 1/4W",,SILK C V1,"Blue: R63 to 0V, R64 to C68; R64/R63 = R40/R39 keeps HF unchanged. 13K = BRN-ORG-BLK-RED-BRN. Off-board."
+MAIN,fitted,C66,,330nF,,1,Capacitor Film,,SILK C V1,Red LF block. Off-board.
+MAIN,fitted,C67,,3.3nF,,1,Capacitor Film,,SILK C V1,Red HF shelf. Off-board.
+MAIN,fitted,C68,,100nF,,1,Capacitor Film,,SILK C V1,Blue LF shelf corner. Off-board.
+MAIN,fitted,,,wire,,3,Hookup wire (1 shielded),,SILK C V1,"(1) U12 pin 2 / OUTPUT_FB_SUM to P4A+P4B, shielded, keep short. (2) TP7 / T2_DRIVE to C68. (3) 0V to R61, C67, R63."

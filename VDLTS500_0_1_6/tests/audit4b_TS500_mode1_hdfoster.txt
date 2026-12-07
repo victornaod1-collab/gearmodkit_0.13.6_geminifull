@@ -1,0 +1,67 @@
+# cmd (cwd VDLTS500_0_1_6/, 07/12, kit 0.13.5+L33; DIAGNOSTIC netlist tests/diag/TS500_hdfoster.net = golden r2 with HD1 replaced by Foster R-L network, NOT locked):
+# python3 -I ../kit/tools/gmk.py audit-4b tests/diag/TS500_hdfoster.net --models spice/models.lib --map sync_map.tsv --gnd 0V,GND --in IN_HOT,IN_COLD --out OUT_HOT,OUT_COLD --board MAIN --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 --dsp . --vfs-in 13.790838 --vfs-out 1 --params '{"mode":1}' --levels L   (L = -20, -10, 0, one process each)
+# U6/U7/U8 masks = product defaults speed=1 (15") eq=1 (EQ~): DG412 default 0000 in the earlier run left the head-bump network disconnected.
+## level -20 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 1
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ -20 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -34.310 dB (đã bù)
+Gain tuyệt đối B/A -34.310 dB  SỬA
+Null (B-A re A rms)            -36.1 dB  FAIL (ngưỡng -60)
+=> SỬA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -66.1 /   -86.6 dBc  (bỏ qua < -60.0)  BỎ QUA
+H3    -88.7 /  -101.2 dBc  (bỏ qua < -67.0)  BỎ QUA
+H4   -123.0 /   -98.1 dBc  (bỏ qua < -72.0)  BỎ QUA
+H5   -128.7 /  -113.0 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6   -156.3 /  -112.2 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7   -169.8 /  -123.7 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -167.8 /  -136.8 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -170.1 /  -132.7 dBc  (bỏ qua < -86.1)  BỎ QUA
+=> BỎ QUA
+FAIL audit-4b: 4b product differs from 4a Oracle above the ear thresholds (verdict SỬA)
+## level -10 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 1
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ -10 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -34.302 dB (đã bù)
+Gain tuyệt đối B/A -34.302 dB  SỬA
+Null (B-A re A rms)            -36.1 dB  FAIL (ngưỡng -60)
+=> SỬA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -56.9 /   -95.1 dBc  (bỏ qua < -60.0)  SỬA
+H3    -73.2 /   -89.6 dBc  (bỏ qua < -67.0)  BỎ QUA
+H4    -90.9 /  -100.1 dBc  (bỏ qua < -72.0)  BỎ QUA
+H5    -95.1 /  -107.4 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6   -142.1 /  -111.0 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7   -116.2 /  -117.1 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -136.6 /  -116.1 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -136.0 /  -124.6 dBc  (bỏ qua < -86.1)  BỎ QUA
+Chẵn/lẻ trội đổi chiều  SỬA
+=> SỬA
+FAIL audit-4b: 4b product differs from 4a Oracle above the ear thresholds (verdict SỬA)
+## level 0 dBu
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 1
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ 0 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -34.305 dB (đã bù)
+Gain tuyệt đối B/A -34.305 dB  SỬA
+Null (B-A re A rms)            -36.1 dB  FAIL (ngưỡng -60)
+=> SỬA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A oracle_4a_0.wav | B product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2    -53.7 /   -65.4 dBc  (bỏ qua < -60.0)  SỬA
+H3    -81.6 /   -65.5 dBc  (bỏ qua < -67.0)  SỬA
+H4    -70.2 /   -83.3 dBc  (bỏ qua < -72.0)  lệch dấu  SỬA
+H5    -80.0 /  -102.6 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6    -86.7 /  -106.2 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7    -89.4 /  -116.1 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -104.2 /  -114.8 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -100.2 /  -118.2 dBc  (bỏ qua < -86.1)  BỎ QUA
+=> SỬA
+FAIL audit-4b: 4b product differs from 4a Oracle above the ear thresholds (verdict SỬA)

@@ -1,0 +1,14 @@
+{
+  "name": "gear-mod-kit",
+  "version": "0.13.5",
+  "description": "Gear Mod Kit 0.13.5 — Hardware-faithful analog-to-DSP modeling (netlist -> ngspice + nodal DK -> C++/JUCE VST3) with 4-layer Oracle verification.",
+  "author": {
+    "name": "V Doan Audio"
+  },
+  "skills": [
+    "./",
+    "./skills/gmk-hw",
+    "./skills/gmk-dsp",
+    "./skills/gmk-gate"
+  ]
+}

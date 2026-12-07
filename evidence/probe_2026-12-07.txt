@@ -1,0 +1,46 @@
+# probe 2026-12-07 | Linux 6.12.105+ | python 3.11.2
+root: /working_dir/c_ca4d67aed6ee8786/artifacts/work/gmk_0135/gearmodkit_0.13.5_clean_for_github-562227b9fafcb3cfb9ce9580226790908c57c771
+## session tools (as reported by the agent): (none reported)
+## command probes
+python3: /usr/bin/python3 | rc=0 | Python 3.11.2
+python: NOT FOUND (shutil.which -> None)
+ngspice: /usr/bin/ngspice | rc=0 | ****** / ** ngspice-39 : Circuit level simulation program
+g++: /usr/bin/g++ | rc=0 | g++ (Debian 12.2.0-14+deb12u1) 12.2.0 / Copyright (C) 2022 Free Software Foundation, Inc.
+clang++: NOT FOUND (shutil.which -> None)
+cmake: /usr/bin/cmake | rc=0 | cmake version 3.25.1 / 
+ninja: /usr/bin/ninja | rc=0 | 1.11.1
+pluginval: NOT FOUND (shutil.which -> None)
+git: /usr/bin/git | rc=0 | git version 2.39.5
+JUCE env: not set (JUCE_DIR/JUCE_PATH)
+## tree grep: pluginval / .vst3 (names, then text)
+name: (no file name matches)
+text: STATE.md (6 lines)
+text: VDLTS500_0_1_6/DECISIONS.md (1 lines)
+text: VDLTS500_0_1_6/HANDOFF_TS500.md (1 lines)
+text: VDLTS500_0_1_6/README.md (1 lines)
+text: VDLTS500_0_1_6/START_HERE.md (2 lines)
+text: VDLTS500_0_1_6/run.py (1 lines)
+text: VDL_COMP_DSP_Base_1_0_4/README.md (1 lines)
+text: VDL_COMP_DSP_Base_1_0_4/VERIFICATION.json (1 lines)
+text: VDL_COMP_DSP_Base_1_0_4/run.py (1 lines)
+text: VDL_COMP_DSP_Base_1_0_4/start_here.md (1 lines)
+text: VDL_SAT_DSP_Base_1_0_0/HANDOFF_SAT.md (1 lines)
+text: VDL_SAT_DSP_Base_1_0_0/README.md (1 lines)
+text: VDL_SAT_DSP_Base_1_0_0/VERIFICATION.json (1 lines)
+text: VDL_SAT_DSP_Base_1_0_0/run.py (1 lines)
+text: _RECOVERY/STATE.md (4 lines)
+text: _RECOVERY/VDLTS500_0_1_6/DECISIONS.md (1 lines)
+text: _RECOVERY/docs/AGENT_ERRORS.md (9 lines)
+text: _RECOVERY/kit/AGENTS.md (2 lines)
+text: _RECOVERY/kit/tools/gmk.py (13 lines)
+text: docs/AGENT_ERRORS.md (9 lines)
+text: docs/AUDIT_BRIEF.md (3 lines)
+text: docs/CHANGELOG.md (1 lines)
+text: docs/HANDOFF.md (2 lines)
+text: docs/USER_PROMPTS.md (1 lines)
+text: docs/archive/STATE_2026-12-06_1955_truoc_khoi_phuc.md (5 lines)
+text: kit/AGENTS.md (2 lines)
+text: kit/stages/S4_dsp_product.md (3 lines)
+text: kit/stages/S5_release_gate.md (2 lines)
+text: kit/tools/gmk.py (13 lines)
+text: skills/gmk-dsp/SKILL.md (2 lines)

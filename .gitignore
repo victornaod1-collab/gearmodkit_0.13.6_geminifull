@@ -1,0 +1,7 @@
+__pycache__/
+kit/gmk_st*/
+kit/tmp*/
+dist/
+
+# Cowork/Claude output files (build zips etc.), never commit
+Claude outputs/

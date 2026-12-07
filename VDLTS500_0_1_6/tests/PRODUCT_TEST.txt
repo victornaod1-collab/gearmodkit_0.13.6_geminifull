@@ -1,0 +1,137 @@
+# netlist TS500 golden r2 sha256 1331c01e | VDLTS500 0.1.6
+PASS DRIVE min = network end point (kDriveMinDb)                      -15.0678 dB
+PASS DRIVE max = network end point (kDriveMaxDb)                       13.8789 dB
+PASS DRIVE inverse round trip, max |pos error|                          0.0000 
+INFO DRIVE law at rotation 0.25                                        -6.6924 dB
+INFO DRIVE law at rotation 0.50                                        -0.6039 dB
+INFO DRIVE law at rotation 0.75                                         5.4893 dB
+PASS HeadError A(s) vs closed form, 20 Hz-10 kHz                        0.0171 dB max
+PASS CoilCurrent 1-rho(s) vs closed form, 20 Hz-10 kHz                  0.0073 dB max
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ+ (full corr) (model only)            0.0460 dB max
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ~ 7.5" (model only)                   0.0460 dB max
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ~ 15" (model only)                    0.0460 dB max
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ~ 30" (model only)                    0.0461 dB max
+INFO   raw max 0.038 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ- 7.5" (model only)                   0.0378 dB max
+INFO   raw max 0.038 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ- 15" (model only)                    0.0377 dB max
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+PASS Linear vs analog @48k, Lo, EQ- 30" (model only)                    0.0461 dB max
+INFO   raw max 0.064 dB (incl. base transport); model-only worst at 20000 Hz
+PASS Linear vs analog @44.1k, Lo, EQ- 15" (model only)                  0.0643 dB max
+INFO   raw max 0.030 dB (incl. base transport); model-only worst at 20000 Hz
+PASS Linear vs analog @96.0k, Lo, EQ- 15" (model only)                  0.0304 dB max
+INFO Base transport (halfband up/down) at 20 kHz, 44.1k                -0.0001 dB
+INFO Base transport (halfband up/down) at 20 kHz, 48.0k                -0.0001 dB
+INFO   raw max 0.041 dB (incl. base transport); model-only worst at 12500 Hz
+INFO   raw max 0.046 dB (incl. base transport); model-only worst at 12500 Hz
+INFO Small-signal 1 kHz gain, Lo, DRIVE centre, EQ+                    -0.0009 dB
+PASS Mid small-signal offset = R11/(R9+R10+R11)                        -1.5952 dB
+PASS Hi small-signal offset = R11/(R9+R10+R11)                         -1.5864 dB
+INFO Head bump 7.5": peak 38.7 Hz                                       3.5107 dB
+INFO Head bump 7.5": dip  111.7 Hz                                     -3.4363 dB
+INFO Head bump 15": peak 56.4 Hz                                        3.5233 dB
+INFO Head bump 15": dip  163.3 Hz                                      -3.4424 dB
+INFO Head bump 30": peak 82.3 Hz                                        3.5806 dB
+INFO Head bump 30": dip  238.7 Hz                                      -3.4666 dB
+INFO EQ- low-pass 7.5": -3 dB frequency (0 = none below 60 kHz)      6580.1539 Hz
+INFO EQ- low-pass 15": -3 dB frequency (0 = none below 60 kHz)      13062.1059 Hz
+INFO EQ- low-pass 30": -3 dB frequency (0 = none below 60 kHz)          0.0000 Hz
+INFO Hi  N1 voltage at A=+0.5 V (U3b out = 3.66 x)                      0.4573 V
+INFO Hi  N1 voltage at A=+1.0 V (U3b out = 3.66 x)                      0.9061 V
+INFO Hi  N1 voltage at A=+2.0 V (U3b out = 3.66 x)                      1.6237 V
+INFO Hi  N1 voltage at A=+4.0 V (U3b out = 3.66 x)                      2.1172 V
+INFO Hi  N1 voltage at A=+8.0 V (U3b out = 3.66 x)                      2.4085 V
+INFO Mid N1 voltage at A=-0.5 V                                        -0.4580 V
+INFO Mid N1 voltage at A=-1.0 V                                        -0.9129 V
+INFO Mid N1 voltage at A=-2.0 V                                        -1.7542 V
+INFO Mid N1 voltage at A=-4.0 V                                        -2.5297 V
+INFO Mid N1 voltage at A=-8.0 V                                        -2.9308 V
+PASS Mid clamp polarity: A=-8 V clamped, A=+8 V linear divider         -2.9308 V
+INFO Input for TP2 = 6.5 VAC @1 kHz (setup-guide point), DRIVE centre, Lo   -12.5209 dBFS pk
+INFO Lo     100 Hz in -30.0 dBFS: gain change  -0.00 dB  H2  -174.9 dB  H3   -81.7 dB
+INFO Lo     100 Hz in -20.0 dBFS: gain change  -0.02 dB  H2  -181.1 dB  H3   -61.8 dB
+INFO Lo     100 Hz in -15.0 dBFS: gain change  -0.06 dB  H2  -173.2 dB  H3   -51.8 dB
+INFO Lo     100 Hz in -10.0 dBFS: gain change  -0.81 dB  H2   -24.2 dB  H3   -25.3 dB
+INFO Lo     100 Hz in  -6.0 dBFS: gain change  -3.25 dB  H2   -20.0 dB  H3   -15.3 dB
+INFO Lo     100 Hz in  -3.0 dBFS: gain change  -5.91 dB  H2   -21.9 dB  H3   -12.1 dB
+INFO Lo    1000 Hz in -30.0 dBFS: gain change  -0.00 dB  H2  -175.7 dB  H3   -84.5 dB
+INFO Lo    1000 Hz in -20.0 dBFS: gain change  -0.02 dB  H2  -168.6 dB  H3   -64.5 dB
+INFO Lo    1000 Hz in -15.0 dBFS: gain change  -0.06 dB  H2  -176.6 dB  H3   -54.5 dB
+INFO Lo    1000 Hz in -10.0 dBFS: gain change  -0.82 dB  H2   -24.0 dB  H3   -25.5 dB
+INFO Lo    1000 Hz in  -6.0 dBFS: gain change  -3.56 dB  H2   -20.4 dB  H3   -16.1 dB
+INFO Lo    1000 Hz in  -3.0 dBFS: gain change  -6.27 dB  H2   -20.8 dB  H3   -13.6 dB
+INFO Mid    100 Hz in -30.0 dBFS: gain change  -0.00 dB  H2   -90.1 dB  H3   -83.6 dB
+INFO Mid    100 Hz in -20.0 dBFS: gain change  -0.02 dB  H2   -62.3 dB  H3   -60.3 dB
+INFO Mid    100 Hz in -15.0 dBFS: gain change  -0.09 dB  H2   -47.5 dB  H3   -47.5 dB
+INFO Mid    100 Hz in -10.0 dBFS: gain change  -0.56 dB  H2   -28.1 dB  H3   -30.6 dB
+INFO Mid    100 Hz in  -6.0 dBFS: gain change  -2.26 dB  H2   -16.1 dB  H3   -19.9 dB
+INFO Mid    100 Hz in  -3.0 dBFS: gain change  -4.70 dB  H2   -14.0 dB  H3   -15.3 dB
+INFO Mid   1000 Hz in -30.0 dBFS: gain change  -0.00 dB  H2   -88.9 dB  H3   -85.7 dB
+INFO Mid   1000 Hz in -20.0 dBFS: gain change  -0.02 dB  H2   -62.1 dB  H3   -62.5 dB
+INFO Mid   1000 Hz in -15.0 dBFS: gain change  -0.11 dB  H2   -46.6 dB  H3   -48.8 dB
+INFO Mid   1000 Hz in -10.0 dBFS: gain change  -0.67 dB  H2   -27.7 dB  H3   -32.1 dB
+INFO Mid   1000 Hz in  -6.0 dBFS: gain change  -2.55 dB  H2   -16.7 dB  H3   -20.5 dB
+INFO Mid   1000 Hz in  -3.0 dBFS: gain change  -5.11 dB  H2   -14.0 dB  H3   -16.5 dB
+INFO Hi     100 Hz in -30.0 dBFS: gain change  -0.00 dB  H2  -168.5 dB  H3   -73.7 dB
+INFO Hi     100 Hz in -20.0 dBFS: gain change  -0.07 dB  H2  -170.5 dB  H3   -51.2 dB
+INFO Hi     100 Hz in -15.0 dBFS: gain change  -0.34 dB  H2  -172.1 dB  H3   -35.2 dB
+INFO Hi     100 Hz in -10.0 dBFS: gain change  -1.90 dB  H2  -172.4 dB  H3   -20.6 dB
+INFO Hi     100 Hz in  -6.0 dBFS: gain change  -4.37 dB  H2   -72.3 dB  H3   -15.4 dB
+INFO Hi     100 Hz in  -3.0 dBFS: gain change  -6.65 dB  H2   -45.9 dB  H3   -13.4 dB
+INFO Hi    1000 Hz in -30.0 dBFS: gain change  -0.00 dB  H2  -164.6 dB  H3   -75.0 dB
+INFO Hi    1000 Hz in -20.0 dBFS: gain change  -0.08 dB  H2  -174.7 dB  H3   -52.7 dB
+INFO Hi    1000 Hz in -15.0 dBFS: gain change  -0.43 dB  H2  -172.3 dB  H3   -36.0 dB
+INFO Hi    1000 Hz in -10.0 dBFS: gain change  -2.24 dB  H2  -180.5 dB  H3   -22.6 dB
+INFO Hi    1000 Hz in  -6.0 dBFS: gain change  -4.81 dB  H2   -90.6 dB  H3   -18.1 dB
+INFO Hi    1000 Hz in  -3.0 dBFS: gain change  -7.12 dB  H2   -51.3 dB  H3   -16.3 dB
+INFO core   100 Hz @TP2 6.5 VAC: H3 on   -35.6 dB / off   -36.9 dB, fundamental on-off -0.09 dB
+INFO core  1000 Hz @TP2 6.5 VAC: H3 on   -44.5 dB / off   -48.0 dB, fundamental on-off -0.09 dB
+INFO core  5000 Hz @TP2 6.5 VAC: H3 on   -56.0 dB / off  -156.0 dB, fundamental on-off -0.07 dB
+INFO limiting Lo  in -30.0 dBFS: 100 Hz  -0.00 dB, 10 kHz  -0.01 dB
+INFO limiting Lo  in -20.0 dBFS: 100 Hz  -0.02 dB, 10 kHz  -0.12 dB
+INFO limiting Lo  in -15.0 dBFS: 100 Hz  -0.06 dB, 10 kHz  -3.30 dB
+INFO limiting Lo  in -10.0 dBFS: 100 Hz  -0.81 dB, 10 kHz  -7.93 dB
+INFO limiting Lo  in  -6.0 dBFS: 100 Hz  -3.25 dB, 10 kHz -11.84 dB
+INFO limiting Hi  in -30.0 dBFS: 100 Hz  -0.00 dB, 10 kHz  -0.07 dB
+INFO limiting Hi  in -20.0 dBFS: 100 Hz  -0.07 dB, 10 kHz  -2.33 dB
+INFO limiting Hi  in -15.0 dBFS: 100 Hz  -0.34 dB, 10 kHz  -5.68 dB
+INFO limiting Hi  in -10.0 dBFS: 100 Hz  -1.90 dB, 10 kHz  -9.68 dB
+INFO limiting Hi  in  -6.0 dBFS: 100 Hz  -4.37 dB, 10 kHz -13.10 dB
+INFO classA output  +0.0 dB, DRIVE max, in -30.0 dBFS 100 Hz: H2  -175.9 dB  H3   -52.8 dB
+INFO classA output  +0.0 dB, DRIVE max, in -20.0 dBFS 100 Hz: H2   -20.3 dB  H3   -14.6 dB
+INFO classA output  +0.0 dB, DRIVE max, in -15.0 dBFS 100 Hz: H2   -23.8 dB  H3   -11.0 dB
+INFO classA output  +0.0 dB, DRIVE max, in -10.0 dBFS 100 Hz: H2   -27.1 dB  H3   -10.0 dB
+INFO classA output -12.0 dB, DRIVE max, in -30.0 dBFS 100 Hz: H2  -181.1 dB  H3   -52.8 dB
+INFO classA output -12.0 dB, DRIVE max, in -20.0 dBFS 100 Hz: H2  -174.9 dB  H3   -16.7 dB
+INFO classA output -12.0 dB, DRIVE max, in -15.0 dBFS 100 Hz: H2  -179.7 dB  H3   -11.4 dB
+INFO classA output -12.0 dB, DRIVE max, in -10.0 dBFS 100 Hz: H2  -184.6 dB  H3   -10.1 dB
+INFO alias Lo  f0  7002.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total   -99.7 dB, worst bin  -105.4 dB re fund
+INFO alias Mid f0  7002.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total   -84.0 dB, worst bin   -90.1 dB re fund
+INFO alias Hi  f0  7002.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total  -119.2 dB, worst bin  -125.7 dB re fund
+INFO alias Lo  f0 15000.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total   -68.2 dB, worst bin   -71.3 dB re fund
+INFO alias Mid f0 15000.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total   -44.1 dB, worst bin   -48.7 dB re fund
+INFO alias Hi  f0 15000.0 Hz DRIVE  -0.6 dB in -12.0 dBFS: non-harmonic total   -83.0 dB, worst bin   -86.0 dB re fund
+INFO alias Lo  f0  7002.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total   -93.5 dB, worst bin   -97.5 dB re fund
+INFO alias Mid f0  7002.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total   -67.4 dB, worst bin   -72.1 dB re fund
+INFO alias Hi  f0  7002.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total  -102.6 dB, worst bin  -107.4 dB re fund
+INFO alias Lo  f0 15000.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total   -74.9 dB, worst bin   -78.0 dB re fund
+INFO alias Mid f0 15000.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total   -37.3 dB, worst bin   -41.0 dB re fund
+INFO alias Hi  f0 15000.0 Hz DRIVE  -0.6 dB in  -6.0 dBFS: non-harmonic total   -78.7 dB, worst bin   -81.8 dB re fund
+INFO alias Lo  f0  7002.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -47.5 dB, worst bin   -51.4 dB re fund
+INFO alias Mid f0  7002.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -35.2 dB, worst bin   -40.1 dB re fund
+INFO alias Hi  f0  7002.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -47.7 dB, worst bin   -51.7 dB re fund
+INFO alias Lo  f0 15000.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -38.0 dB, worst bin   -41.0 dB re fund
+INFO alias Mid f0 15000.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -16.4 dB, worst bin   -20.3 dB re fund
+INFO alias Hi  f0 15000.0 Hz DRIVE +13.9 dB in  -6.0 dBFS: non-harmonic total   -38.1 dB, worst bin   -41.2 dB re fund
+INFO Switch speed 15->7.5 (EQ-): max |dy| after/before                  0.0034 dB
+INFO Switch EQ- -> EQ+: max |dy| after/before                           0.1740 dB
+INFO Switch mode Lo -> Hi: max |dy| after/before                       -0.0000 dB
+PASS Finite output: 4 rates x 5 block sizes x random automation + NaN/1e6 input     1.0000 
+PASS Silence after 2 s full-scale 50 Hz (Hi, DRIVE max): last-second RMS     0.0000 FS
+INFO CPU: stereo 48 kHz, wall time per second of audio (g++ -O2, this container)     0.0486 s
+RESULT PASS (0 implementation check failures)

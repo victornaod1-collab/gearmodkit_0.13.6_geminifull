@@ -1,0 +1,29 @@
+bench_jpk  eta=0.000  DRIVE gain used 5.058 (network max 4.942)
+INFO JPK 1k TP1..TP6 model: 1.400 6.082 2.737 2.738 2.738 2.538 | hw 1.4 6.0 2.7 2.7 2.7 2.5
+PASS TP2/TP1 1 kHz (pre-emphasis x U3b) dB                      model   12.76  hw   12.64  tol 0.50
+PASS [fit c] TP3/TP2 1 kHz (HD1 + U2b) dB, JPK unit             model   -6.94  hw   -6.94  tol 0.50
+PASS TP6/TP3 1 kHz (de-emphasis) dB                             model   -0.65  hw   -0.67  tol 0.50
+PASS [held-out] TP3/TP2 1 kHz, Christoph unit, dB               model   -6.91  hw   -6.92  tol 0.50
+PASS [fit Hs] TP3/TP2 100 Hz, Christoph unit, dB                model   -6.85  hw   -6.63  tol 0.50
+PASS TP2/TP1 100 Hz [Christoph good unit] dB                    model   12.10  hw   12.04  tol 0.50
+INFO HD1 tilt TP3/TP2 100 Hz - 1 kHz: model +0.05 dB, hw +0.29 dB
+INFO 1k 0.4 VAC out Lo/Mid/Hi: model 9.53 7.83 7.25 V | JPK 9.2 7.4 7.1 V
+PASS [fit Hs] SAT Mid/Lo 1 kHz dB (5 units mean)                model   -1.71  hw   -1.94  tol 0.50
+PASS [fit Hs] SAT Hi/Lo 1 kHz dB (5 units mean)                 model   -2.38  hw   -2.50  tol 0.50
+INFO JPK unit only: Mid/Lo hw -1.89, Hi/Lo hw -2.25 dB
+PASS [held-out] LF table absolute offset (same DRIVE as 1 kHz row) dB model   -0.57  hw    0.00  tol 1.00
+PASS LF 40 Hz 7.5" residual after common offset, dB             model    0.02  hw    0.00  tol 1.00
+PASS LF 40 Hz 15" residual after common offset, dB              model    0.05  hw    0.00  tol 1.00
+PASS LF 40 Hz 30" residual after common offset, dB              model   -0.05  hw    0.00  tol 1.00
+PASS LF 60 Hz 7.5" residual after common offset, dB             model   -0.46  hw    0.00  tol 1.00
+PASS LF 60 Hz 15" residual after common offset, dB              model    0.17  hw    0.00  tol 1.00
+PASS LF 60 Hz 30" residual after common offset, dB              model    0.08  hw    0.00  tol 1.00
+PASS LF 80 Hz 7.5" residual after common offset, dB             model   -0.50  hw    0.00  tol 1.00
+PASS LF 80 Hz 15" residual after common offset, dB              model    0.01  hw    0.00  tol 1.00
+PASS LF 80 Hz 30" residual after common offset, dB              model    0.29  hw    0.00  tol 1.00
+PASS LF 80 Hz BIAS right residual after common offset, dB       model    0.38  hw    0.00  tol 1.00
+PASS [held-out] 10k 7.5" BIAS left absolute dB (DMM 10 kHz caveat) model   -0.08  hw    0.00  tol 1.00
+PASS [held-out] 10k 15" BIAS left absolute dB (DMM 10 kHz caveat) model    0.12  hw    0.00  tol 1.00
+PASS [held-out] 10k 30" BIAS left absolute dB (DMM 10 kHz caveat) model   -0.27  hw    0.00  tol 1.00
+PASS [held-out] 10k 7.5" BIAS right absolute dB (DMM 10 kHz caveat) model   -0.26  hw    0.00  tol 1.00
+RESULT PASS (0 gate failures)

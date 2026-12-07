@@ -1,0 +1,6 @@
+{
+  "name": "continuity",
+  "version": "0.2.0",
+  "description": "Work state lives in a file, not in chat: STATE.md is re-read at every session start and after every compaction.",
+  "author": { "name": "V Doan Audio" }
+}

@@ -1,0 +1,39 @@
+# sources/manifest.tsv — Gear Mod Kit WP1 source ledger (do not package sources/ binaries into releases)
+# id	kind	target	date	sha256	page	note
+ds_vishay_1n4148	file	sources/1N4148.pdf	2026-12-04	2b299c44fd1d4f9af2f6c4de0ccc8c50012d903897f64c7fb07f154a944ba8d6	p.1-2	Vishay 1N4148/1N914 (VF@10mA<1V, sim=0.694V)
+ds_onsemi_1n5817	file	sources/1N5817-D.PDF	2026-12-04	c8f1245242ec9eceea5d8fc6a103c78e1343fd30ac8b81cb89091bcd8acf19fa	p.2	Onsemi 1N5817/D (VF@0.1/1/3A<=0.32/0.45/0.75V, sim=0.291/0.419/0.560V)
+ds_onsemi_2n3904	file	sources/2N3904-D.pdf	2026-12-04	618ea38ec0b307b7b09057185adc3dd670712d05e3e4319a5653312844194560	p.2	Onsemi 2N3904/D (hFE 100..300@10mA, sim=293.5)
+ds_onsemi_2n3906	file	sources/2N3906-D.PDF	2026-12-04	7895038c455672875cb6f43d9e2d626b5717345b11d76868ab5a5b405141376d	p.2	Onsemi 2N3906/D (hFE 100..300@10mA, sim=195.1)
+ds_onsemi_bc550	file	sources/BC550-D.PDF	2026-12-04	aede5cb8d2dd561715468cae03b618f1b3f7d767e922f9e0b56dbe2fe0226f9a	p.2	Onsemi BC550/D (BC546/547 B:200..450 C:420..800, VBE=580..700mV)
+ds_onsemi_bc556b	file	sources/BC556B-D.PDF	2026-12-04	484ae9cf72cf2cf0c2fa507b39404a36929882426a20c2419e3fe29267cc0320	p.2	Onsemi BC556B/D (BC556B/557B:180..460 C:420..800, VBE=-550..-700mV)
+ds_ti_sbos058b	file	sources/sbos058b.pdf	2026-12-04	ede0a2dfc224c765e4198acd7784efec08e8e0ae17098d896bd0d557033945b7	p.7	TI OPA2134 SBOS058B (GBW=8MHz, SR=20V/us)
+ltspice_dio	url	https://ltwiki.org/index.php?title=Standard.dio	2026-12-04	-	-	LTwiki standard.dio community SPICE lib
+ltspice_bjt	url	https://ltwiki.org/index.php?title=Standard.bjt	2026-12-04	-	-	LTwiki standard.bjt community SPICE lib
+ltspice_jft	url	https://ltwiki.org/index.php?title=Standard.jft	2026-12-04	-	-	LTwiki standard.jft community SPICE lib
+ds_onsemi_bat54	file	sources/BAT54-D.pdf	2026-12-06	b6d0713160c66fd193c6ea553e2cf9364cb8df58f48d033a7d36a0811867884c	p.4	-
+ds_onsemi_mbr0520l	file	sources/MBR0520L-D.pdf	2026-12-06	f61a2fe55ece0ea304c9c27239b926b67f79f062d64d48d0696e2741ea682ca3	p.4	-
+ds_onsemi_2n5089	file	sources/2N5088-5089-D.pdf	2026-12-06	09f56fcc98024bef153eaf9c05b318e3ffc78fbb1b70e1f993a6d8ce8c4a28c7	p.3	-
+ds_onsemi_2n5087	file	sources/2N5087-D.pdf	2026-12-06	09f53fa5af33d916e4a248bad31a40c9f5f5f4148fb29242becc91ef31420d89	p.3	-
+ds_onsemi_2n4401	file	sources/2N4401-D.pdf	2026-12-06	2ff9b5f9384828924cc15e6596367376efc85fc48d220d8c9ff7592f0a35f9a7	p.6	-
+ds_onsemi_2n4403	file	sources/2N4403-D.pdf	2026-12-06	7d9794a0262b53f26f36cfd97a681384b358901c61fb5ac5956e785fe61b6bf9	p.3	-
+ds_onsemi_2n3055	file	sources/2N3055-D.pdf	2026-12-06	17b6421d2c88b414b4928c6d88c8f5dd8a3f5fb7bd38f5d58af480c5c7c9ea2f	p.2	-
+ds_onsemi_2n3819	file	sources/2N3819-D.pdf	2026-12-06	d99401b2a72c54ccd25beb70c7e93cbd1bdf537356313508f05db1afc3979983	p.3	-
+ds_vishay_2n4416	file	sources/2N4416-Vishay.pdf	2026-12-06	3e8b8379cb2b52f5937539ecd252e012b7c036da9b04b9dc386bf70f876c8f0c	p.4	-
+ds_central_2n4393	file	sources/2N4393-Central.PDF	2026-12-06	282e635ab177d00964cdcccbe0ca7f5b1c74ad02fc98f24ce73c413fc5c0a939	p.1	-
+ds_onsemi_2n5460	file	sources/2N5460-D.pdf	2026-12-06	48aba5b2d3f5f05af7e3b215b5d3eb90d42a8e869103371eac94a8cda0cef25e	p.3-4	-
+ds_rca_12ax7	file	sources/12ax7-rca1962.pdf	2026-12-05	5cc8e8699cb291dd7a8a507329819f01250b2aacba180e15bd79a246ed5de56f	p.1	RCA 12AX7 average characteristics (Va=250V/-2V->1.2mA, Va=100V/-1V->0.5mA)
+ds_pe_vtl5c3	file	sources/vtl5c3.pdf	2026-12-05	5081cc7bbccc01e26c0c0439ef4261c9635cebe23598a01386bdbcb880189874	p.1	PerkinElmer VTL5C3 (1mA=10k, 10mA=1k, 40mA=500, dark=10M, ton=2.5ms, toff=35ms)
+ds_that_2181	file	sources/THAT_2181-Series_Datasheet.pdf	2026-12-05	826b802a9b3bda3a27ebad9305538b8a564f13ff77db09b81d0f32b613d3f622	p.2-3	THAT 2181 (EC+=6.1mV/dB, EC-=-6.1mV/dB, -60..+40dB)
+ds_ti_lm13700	file	sources/lm13700.pdf	2026-12-05	8b2239a8b97659008b7373e29cf4401cacc76c377b50a6d0c90ed52ecfc7acee	p.4-5	TI LM13700 (gm=19.2*Iabc, 2*Vbe bias drop, Iabc<=2mA)
+ds_fairchild_2n5486	file	sources/2N5486-Fairchild.pdf	2026-12-06	c16fe6e4cc9eb3039c0067de70ce971ddb14c82de55d43176a05d395775d186e	p.3	-
+onsemi_2n6488_2n6487d	file	sources/2N6487-D.pdf	2026-12-06	7210492c93c4223e825286ff151aecd0d335d9cf11cfabc92199e81318c2f9d2	p.2	-
+ti_tl072_slos080w	file	sources/tl071.pdf	2026-12-06	d6e672f79ba4941d864de72e5d93983e5fd3dbe50f3bcbaac3d83d5007333689	p.1	-
+ti_lm4562_snas326k	file	sources/lm4562.pdf	2026-12-06	7ee3c8e4db613e3d3b0a7b6be559ec36dc642106a325ca27a84dcc677949a627	p.1	-
+ti_ne5532_slos075k	file	sources/ne5532.pdf	2026-12-05	d9ab074bb64a1a0374f2c353f0b7854ee55e8a95e6de44c336a1084749fdbcb0	p.3-4	TI NE5532 SLOS075K
+ti_ne5534_slos070d	file	sources/ne5534.pdf	2026-12-05	8df0a04b9b16637a2516b7f694104b5b48b7bda38be44a10ebde99e8002f36f4	p.5	TI NE5534 SLOS070D
+ds_central_2n5114	url	https://makerselectronics.com/wp-content/uploads/2025/09/2N5114.pdf	2026-12-06	-	p.1	Central Semi 2N5114 (download_wp1_sources.py)
+ds_central_2n5484	url	https://www.mouser.com/datasheet/2/68/central%20semiconductor_2n5484-5486-1159865.pdf	2026-12-06	-	p.1	Central Semi 2N5484 (download_wp1_sources.py)
+cc_12au7	url	https://circuitcodex.com	2026-12-06	-	-	circuit-codex CC0 12AU7 Koren params
+cc_6v6gt	url	https://circuitcodex.com	2026-12-06	-	-	circuit-codex CC0 6V6GT Koren params
+ds_onsemi_1n5221b	file	sources/1N5221B-D.pdf	2026-12-06	678c0fd91e615ce23a84b32f22ee5d102a93931a948929c427cc99b854e475e5	p.2	onsemi 1N5221B-1N5252B Rev.5 11/2023 (VZ 2.28/2.4/2.52 @IZT 20mA, ZZT 30, ZZK 1200@0.25mA, IR 100uA@1V)
+ds_onsemi_1n4001	file	sources/1N4001-D.pdf	2026-12-06	403a8acc154cb3da70fcfd9724e918ab99ecc6f635cdb03560391b505711d141	p.2	onsemi 1N4001-1N4007 Rev.18 6/2024 (1N4004 vF 0.93 typ/1.1 max @1A)

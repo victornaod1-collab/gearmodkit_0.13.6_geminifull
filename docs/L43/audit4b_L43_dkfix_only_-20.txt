@@ -1,0 +1,21 @@
+product: . SAT renderer @ 48000 Hz, latency 76 samples removed, controls ['measurement=1', 'mode=1'], V/FS in 13.7908 out 51.9
+Oracle config: board MAIN | --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 | --load - | --close - | core on | product controls {"mode":1}
+=== 4B vs 4A ORACLE (48000 samples @ 48000 Hz, 1000 Hz @ -20 dBu, Oracle 8x) ===
+# gmk 0.13.5 ear | A /home/claude/w/VDLTS500_0_1_6/gmk_4b_d9l705l9/oracle_4a_0.wav | B /home/claude/w/VDLTS500_0_1_6/gmk_4b_d9l705l9/product_4b_0.wav
+Align: B trễ +0.00 mẫu (+0.000 ms), gain B/A -0.032 dB (đã bù)
+Gain tuyệt đối B/A -0.032 dB  BỎ QUA
+Null (B-A re A rms)            -36.1 dB  PASS (ngưỡng -60; lệch pha +0.90° < 5° = BỎ QUA, dư sau bù gain+pha -85.8 dB)
+Tỉ số phức B/A @1000 Hz -0.031 dB, pha +0.90°  pha BỎ QUA (< 5°); null sau bù gain+pha -85.8 dB
+=> BỎ QUA
+--- THD (4a vs 4b) ---
+# gmk 0.13.5 ear | A /home/claude/w/VDLTS500_0_1_6/gmk_4b_d9l705l9/oracle_4a_0.wav | B /home/claude/w/VDLTS500_0_1_6/gmk_4b_d9l705l9/product_4b_0.wav
+f0 1000.00 Hz | order: A dBc / B dBc
+H2   -144.7 /   -86.6 dBc  (bỏ qua < -60.0)  BỎ QUA
+H3   -144.1 /  -101.2 dBc  (bỏ qua < -67.0)  BỎ QUA
+H4   -162.0 /   -98.1 dBc  (bỏ qua < -72.0)  BỎ QUA
+H5   -164.6 /  -113.0 dBc  (bỏ qua < -75.9)  BỎ QUA
+H6   -166.5 /  -112.2 dBc  (bỏ qua < -79.1)  BỎ QUA
+H7   -167.1 /  -123.7 dBc  (bỏ qua < -81.8)  BỎ QUA
+H8   -167.9 /  -136.8 dBc  (bỏ qua < -84.1)  BỎ QUA
+H9   -169.9 /  -132.7 dBc  (bỏ qua < -86.1)  BỎ QUA
+=> BỎ QUA

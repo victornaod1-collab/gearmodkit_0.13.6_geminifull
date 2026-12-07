@@ -1,0 +1,12 @@
+# SAT Base 1.0.0
+- Baseline: supplied SAT DSP Kit 2.3.0; original ZIP untouched.
+- Scope: SAT runtime only; COMP/Stimulus remain separate.
+- Kept: all eight source implementations byte-for-byte; runtime hashes in UPSTREAM_SOURCE.json.
+- Removed: capture, fitting, model selection and design/deliver orchestration.
+- Added: diagnostic model/zero-dB compensation, standalone generator, Windows entry.
+- Executed: inherited RT checks and exact bypass 76-sample PDC on Linux.
+- Executed: 20 renderer parity cases against original source with identical demo tables; byte-identical.
+- Executed: standalone generated-project checks; identity and overwrite protection.
+- NOT RUN: JUCE/Windows build, callback_rt, Projucer, DAW/pluginval, hardware fidelity/alias measurements.
+- Demo sound is not a hardware model; no calibrated loudness compensation.
+- Next: use one named SAT device + its REPORT to implement sound in a separate generated project.

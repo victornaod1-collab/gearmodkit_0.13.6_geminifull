@@ -1,0 +1,3 @@
+// netlist TS500 golden r2 sha256 1331c01e8b4029bad3d52cbeafb7da639a6cd26fdf9f9676c1537d834e1a7489
+netlist netlist/TS500.net sha256 1331c01e board MAIN
+PASS 36 constants checked, 0 mismatch

@@ -1,0 +1,117 @@
+# cmd (cwd VDLTS500_0_1_6/, 07/12 15:2x, kit 0.13.5 + L43/L45; netlist TS500 r3 HD1 Foster 278d31f2): python3 -I ../kit/tools/gmk.py audit-diff netlist/TS500.net --board MAIN --models spice/models.lib --map sync_map.tsv --set SW2a=HI,SW2b=HI,U6=1001,U7=1100,U8=1100 --gnd 0V,GND --in IN_HOT,IN_COLD --out OUT_HOT,OUT_COLD --levels -10,0 --load OUT_HOT,OUT_COLD=10k
+# rc không ghi lại; kết quả: 1A 0 FAIL (2 nút bộ chỉnh lưu VU = INDETERMINATE, ca L29), 1B SKIPPED (phần tử phi tuyến trên đường tín hiệu), 1C solver dGain 0,000 dB, dH tối đa 0,13 dB (< 0,2); model-row 0,56 dB (< 1,0)
+=== LAYER 1A: DC OP (dk vs ngspice, tol 1.0 mV) ===
+Node                   DK (V)  ngspice (V)   Delta (mV)
+B                    0.000000     0.000005      -0.0051
+BIAS_LP_CTL        -14.998980   -14.999000      +0.0200
+BUS_FEED            -0.000003     0.000009      -0.0122
+BYPASS              -0.000000     0.000003      -0.0035
+C                    0.000000     0.000018      -0.0179
+CHASSIS              0.000000     0.000000      +0.0000
+D                    0.000000    -0.000000      +0.0001
+DEEMP_OUT            0.000000    -0.000008      +0.0077
+DEEMP_R37_C39        0.000000     0.000005      -0.0051
+DEEMP_SUM            0.000000     0.000005      -0.0051
+DRIVE_FB_SUM         0.000000     0.000005      -0.0051
+DRIVE_INV_OUT        0.000000     0.000009      -0.0093
+DRIVE_IN_SUM         0.000000     0.000005      -0.0051
+DRIVE_OUT            0.000000     0.000007      -0.0066
+DRIVE_POT_MINUS      0.000000     0.000007      -0.0070
+DRIVE_POT_PLUS       0.000000     0.000009      -0.0089
+DRIVE_POT_W          0.000000     0.000008      -0.0080
+EQ_MINUS             0.000000     0.000013      -0.0127
+EQ_OUT               0.000000     0.000013      -0.0129
+EQ_PLUS              0.000000     0.000008      -0.0077
+HB1                 14.998970    14.998970      +0.0000
+HB2                -14.999990   -15.000000      +0.0100
+HBE                 15.000000    15.000000      +0.0000
+HB_A_BOTTOM          0.000000    -0.000002      +0.0019
+HB_A_BUF             0.000000    -0.000002      +0.0019
+HB_A_C24             0.000000     0.000008      -0.0077
+HB_A_C25             0.000000     0.000000      +0.0000
+HB_A_C27             0.000000    -0.000007      +0.0070
+HB_A_C28             0.000000     0.000000      +0.0000
+HB_A_IN             -0.000000     0.000008      -0.0077
+HB_A_SEND            0.000000     0.000008      -0.0077
+HB_A_SENSE           0.000000    -0.000007      +0.0070
+HB_B_BOTTOM          0.000000    -0.000002      +0.0019
+HB_B_BUF             0.000000    -0.000002      +0.0019
+HB_B_C30             0.000000     0.000013      -0.0127
+HB_B_C31             0.000000     0.000000      +0.0000
+HB_B_C33             0.000000    -0.000007      +0.0070
+HB_B_C34             0.000000     0.000000      +0.0000
+HB_B_IN             -0.000000     0.000013      -0.0127
+HB_B_SEND            0.000000     0.000013      -0.0127
+HB_B_SENSE           0.000000    -0.000007      +0.0070
+HD1_A                0.000000     0.000000      +0.0000
+HD1_B                0.000000    -0.000000      +0.0000
+HD1_C                0.000000     0.000000      +0.0000
+HD1_D                0.000000     0.000000      +0.0000
+HEAD_DRV_U3A         0.000000     0.000009      -0.0087
+HEAD_DRV_U4A         0.000000     0.000009      -0.0087
+HEAD_DRV_U4B         0.000000     0.000009      -0.0087
+HEAD_DRV_U5A         0.000000     0.000009      -0.0087
+HEAD_DRV_U5B         0.000000     0.000009      -0.0087
+HEAD_NODE            0.000000     0.000000      -0.0001
+IN_COLD              0.000000     0.000000      +0.0000
+IN_HOT               0.000000     0.000000      +0.0000
+IN_RF_RETURN         0.000000     0.000000      +0.0000
+LP1                -14.997950   -14.997900      -0.0500
+LP2                -14.999050   -14.999000      -0.0500
+LP_C35_TOP           0.000000     0.000013      -0.0129
+LP_C36_RETURN        0.000000     0.000000      +0.0000
+LP_C37_RETURN        0.000000     0.000000      +0.0000
+LP_IN                0.000000     0.000013      -0.0128
+METER_ENV            0.000000     0.000011      -0.0108
+METER_SIGNAL         0.000000     0.000016      -0.0159
+OUTPUT_AMP_IN        0.000000    -0.000000      +0.0001
+OUTPUT_AMP_OUT       1.679142     1.679234      -0.0920
+OUTPUT_FB_SUM       -0.000002     0.000004      -0.0061
+OUTPUT_POT_TOP       0.000000    -0.000000      +0.0001
+OUTPUT_SINK_OUT    -13.750000   -13.750000      +0.0000
+OUT_COLD            -0.000000     0.000000      -0.0000
+OUT_HOT              0.000000     0.000000      +0.0000
+PLAYBACK_OUT         0.000000     0.000008      -0.0079
+PLAYBACK_R21_C19     0.000000     0.000005      -0.0051
+PLAYBACK_R22_C20     0.000000     0.000005      -0.0051
+PLAYBACK_R23_C21     0.000000     0.000005      -0.0051
+PLAYBACK_R24_C22     0.000000     0.000005      -0.0051
+PLAYBACK_SUM        -0.000000     0.000005      -0.0051
+PREEMP_FB            0.000000     0.000012      -0.0117
+PREEMP_IN            0.000000     0.000007      -0.0066
+PREEMP_R7_C4         0.000000     0.000012      -0.0117
+Q1_EMITTER           1.057667     1.057757      -0.0900
+RACK_VMINUS        -15.000000   -15.000000      +0.0000
+RACK_VPLUS          15.000000    15.000000      +0.0000
+RECORD_C7_R12        0.000000     0.000000      +0.0000
+RECORD_FB            0.000000     0.000004      -0.0035
+RECORD_IN            0.000000    -0.000002      +0.0016
+SAT_CLAMP            0.000000     0.000012      -0.0118
+SAT_D3_K             0.000000     0.000000      -0.0000
+SAT_OUT              0.000000     0.000012      -0.0118
+SAT_ZK               0.000000     0.000000      -0.0000
+SPEED_A             14.998970    14.998970      +0.0000
+SPEED_B            -14.999990   -15.000000      +0.0100
+T1_SEC              -0.000000     0.000001      -0.0009
+T2_DRIVE            -0.000003     0.000009      -0.0122
+T2_SERIES            0.000000     0.000000      +0.0000
+U12B_FOLLOWER        0.000000     0.000005      -0.0051
+V+                  15.000000    15.000000      +0.0000
+V-                 -15.000000   -15.000000      +0.0000
+VU1_A                0.000000     0.000012      -0.0118
+VU1_DIV              0.000000     0.000006      -0.0058
+VU1_RECT_OUT         0.000000     0.043190     -43.1898  INDETERMINATE: U14 open loop (output reaches VU1_DIV/METER_ENV only through diodes), |v+-v-| 0.0 uV dk / 5.0 uV ngspice
+VU2                  0.000000     0.000004      -0.0037
+VU2_DIV              0.000000     0.000001      -0.0013
+VU2_RECT_OUT         0.000000   -12.414500  +12414.5000  INDETERMINATE: U14 open loop (output reaches VU2_DIV/METER_ENV only through diodes), |v+-v-| 0.0 uV dk / 9.5 uV ngspice
+
+=== LAYER 1B: FR (gmk ac vs ngspice .ac) ===
+SKIPPED: nonlinear device on signal path (gmk ac leaves Q/J/V/D OPEN; use spice ac)
+
+=== LAYER 1C: THD (dk thd vs ngspice .tran, tol 0.05 dB gain / 0.2 dBc harm > -90 dBc) ===
+solver row = ngspice on `dk match` cards (decides); model row = ngspice on the full cards (diode caps, op-amp macromodel): reported, FAIL only above 1.0 dB
+  Level   Gain DK   Gain SP    dGain   Max dH
+  -10.0   +10.294   +10.294   0.0000    0.000  solver
+          +10.294   +10.293   0.0010    0.030  model
+   +0.0   +10.279   +10.279   0.0000    0.130  solver
+          +10.279   +10.279   0.0000    0.560  model  (differs: op-amp macromodel / diode caps)
